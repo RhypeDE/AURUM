@@ -1,4 +1,4 @@
-# Local go-webview2 adaptations for AURUM 4.8 Beta 8
+# Local go-webview2 adaptations for AURUM v0.1.0-beta.1
 
 Base dependency remains github.com/jchv/go-webview2 at the version pinned in go.mod.
 Original MIT license/copyright notices remain in vendor and THIRD_PARTY_NOTICES.txt.

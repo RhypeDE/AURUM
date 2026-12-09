@@ -9,12 +9,12 @@
 <p>
   <a href="#schnellstart"><strong>Erste Schritte</strong></a>
   &nbsp; · &nbsp;
-  <a href="./AURUM.exe?raw=true">AURUM.exe herunterladen</a>
+  <a href="#funktionen">Funktionen</a>
   &nbsp; · &nbsp;
-  <a href="./AURUM-Quellcode.zip?raw=true">Quellcode herunterladen</a>
+  <a href="./RELEASE_NOTES.md">Versionshinweise</a>
 </p>
 
-<p><sub>Aktuelle Version: 4.8.0 Beta 8</sub></p>
+<p><sub>Aktuelle Version: v0.1.0-beta.1</sub></p>
 
 </div>
 
@@ -176,7 +176,7 @@ Zugangsdaten oder unbearbeiteten Protokolle öffentlich hoch.
 ## Quellcode & Lizenz
 
 Der vollständige Quellcode wird in diesem Repository als
-[AURUM-Quellcode.zip](./AURUM-Quellcode.zip?raw=true) bereitgestellt. Nach dem
+`AURUM-Quellcode.zip` bereitgestellt. Nach dem
 Entpacken findest du dort die Hinweise zum Bauen und Prüfen der Anwendung.
 
 Der eigene AURUM-Code steht unter der **[MIT-Lizenz](./LICENSE)**.

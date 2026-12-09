@@ -1,0 +1,88 @@
+# AURUM v0.1.0-beta.1
+
+**Erste öffentliche Beta · Windows 10/11 · 64 Bit · Ohne Setup**
+
+AURUM bündelt deine Wetten, Ergebnisse und Auswertungen in einem lokalen
+Wettjournal. Mit dieser Veröffentlichung beginnt die öffentliche Versionsreihe
+bei **v0.1.0-beta.1**.
+
+## Enthaltene Funktionen
+
+- **Deine Bilanz auf einen Blick:** Anzahl der Wetten, W–L-Bilanz, Trefferquote,
+  Nettoprofit und offene Wetten. Die Kennzahlen passen sich den Wettfiltern an.
+- **Einzel- und Kombiwetten:** Wetten erfassen, bearbeiten und duplizieren;
+  Kombis mit 2–20 Tipps und automatischer Gesamtquote anlegen.
+- **Schnelle Abrechnung:** Offene Einzelwetten und Kombitipps per W, L oder S
+  entscheiden. Ergebnisse lassen sich im Bearbeiten-Fenster korrigieren.
+- **Kalender und Jahresübersicht:** Tages- und Monatsprofit, Winning Days sowie
+  die Bilanz aller Monate eines Jahres ansehen.
+- **Interaktiver Profitverlauf:** Ein kompaktes Fenster mit eigenen Filtern für
+  den gesamten Zeitraum, letzte 7/30 Tage, Monat, Jahr oder einen Von-bis-Bereich.
+  Jedes Öffnen beginnt mit „Gesamter Zeitraum“.
+- **Übersichtliche Filter:** Suche, Sportart, Ergebnis und Zeitraum kombinieren;
+  aktive Filter über ihre Labels einzeln entfernen.
+- **Exporte und Sicherungen:** Kalender als PNG/PDF, Wettdaten als CSV und das
+  Journal als JSON-Backup exportieren. Automatische lokale Sicherungen bleiben
+  zusätzlich verfügbar.
+- **Persönliche Oberfläche:** Deutsch und Englisch, 14 Akzentfarben und
+  10 auswählbare Währungen. Ein Währungswechsel rechnet Beträge nicht um.
+- **Analyseseiten in Tabs:** Flashscore, OddsFilter, RotoWire, StatIQ und
+  Backed By Stats als neue Standardliste; eigene HTTPS-Seiten ergänzen und
+  Tabs umsortieren.
+- **Open Source:** Der eigene AURUM-Code steht unter MIT. Die Lizenzhinweise
+  der Fremdkomponenten sind weiterhin enthalten.
+
+## Hinweise für bisherige Tester
+
+- Die früheren Bezeichnungen wie „4.8 Beta 8“ waren interne Entwicklungsstände.
+  Die neue öffentliche Versionsnummer setzt dein Journal nicht zurück.
+- Bestehende Wetten, Einstellungen, Sicherungen und gespeicherte Analyselisten
+  werden auf demselben Windows-Benutzerkonto weiterverwendet.
+- Outlier ist kein Standardanbieter für neue Einrichtungen. Vorhandene
+  gespeicherte Einträge bleiben erhalten; manuelles Hinzufügen ist möglich.
+  Die Umstellung auf die öffentliche Versionsreihe fügt Outlier bei neuen
+  Einrichtungen auch nach einem Neustart nicht automatisch hinzu.
+- In der README gibt es keine direkten Download-Links zur EXE oder zum
+  Quellcode-ZIP mehr.
+
+## Voraussetzungen und Start
+
+1. Windows 10 oder Windows 11 mit **64 Bit** und Microsoft Edge WebView2 Runtime
+   verwenden.
+2. Das Programmpaket vollständig entpacken und **AURUM.exe** starten. Ein
+   AURUM-Setup ist nicht erforderlich.
+3. Beim ersten Start ohne vorhandenes Journal Sprache, Akzentfarbe und Währung
+   auswählen.
+
+Für ein Update AURUM vorher schließen und vorsorglich ein JSON-Backup
+exportieren. Die Datendatei liegt weiterhin getrennt von der EXE unter:
+
+```text
+%LOCALAPPDATA%\AURUM-Desktop\Daten\journal.json
+```
+
+## Bekannte Einschränkungen
+
+- Dies ist eine **Beta**, keine abschließend abgenommene stabile Version.
+- Die EXE ist **nicht digital signiert**. Scanmeldungen früherer Builds sind
+  noch nicht abschließend geklärt. Für diesen Build liegt keine unabhängige
+  Malware-Freigabe vor; Schutzprogramme nicht zur Umgehung von Warnungen abschalten.
+- Die native Windows-/WebView2-Praxisabnahme steht noch aus. Automatisierte
+  Funktions- und Layouttests ersetzen sie nicht.
+- Das Journal bleibt lokal und ist nicht verschlüsselt. Eine Cloud- oder
+  geräteübergreifende Synchronisation ist nicht enthalten.
+- Analyseseiten benötigen Internet. Zugang, Anmeldung und unterstützte Funktionen
+  richten sich nach dem jeweiligen Anbieter und dessen Nutzungsbedingungen.
+
+## Rückmeldungen
+
+Bitte nenne bei einem Fehler die AURUM-Version, deine Windows-Version und die
+Schritte zum Nachstellen. Beschreibe, was du erwartet hast und was stattdessen
+passiert ist. Entferne persönliche Angaben aus Screenshots und Protokollen und
+veröffentliche keine Journaldateien, Backups oder Zugangsdaten.
+
+## Prüfstatus
+
+25 JavaScript-Funktionssuites, native Go-Tests, der Windows-x64-Build und die
+Browser-Layoutprüfungen in Deutsch und Englisch wurden erfolgreich ausgeführt.
+Die weiterhin offenen Praxis- und Sicherheitsprüfungen sind oben aufgeführt.
