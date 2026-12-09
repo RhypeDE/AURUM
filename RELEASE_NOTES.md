@@ -1,3 +1,57 @@
+# AURUM v0.1.0-beta.3
+
+**Dritte öffentliche Beta · Windows 10/11 · 64 Bit · Ohne Setup**
+
+Dieses Update verbessert die Bedienung von Filtern, Einstellungen und Kalender.
+Die fünf Kennzahlen wechseln flüssig vom aktuellen zum neuen Wert.
+
+## Neu und verbessert
+
+- **Moderne Auswahlmenüs:** Einheitliche Menüs mit Akzentfarbe, Auswahlhäkchen,
+  weicher Öffnungsanimation und Tastaturbedienung. Sichtbare Menüs werden vor
+  dem ersten Klick vorbereitet; aufwendige Unschärfeeffekte entfallen.
+- **Stabile Filter:** Suchfeld und Auswahlfelder behalten bei Filterwechseln
+  ihre Position und Breite. Die Textsuche beginnt erst ab drei Zeichen.
+- **Flüssige Kennzahlen:** Wetten, Bilanz, Trefferquote, Profit und offene Wetten
+  wechseln in rund 0,4 Sekunden zum neuen Wert. Schnelle Änderungen setzen am
+  sichtbaren Zwischenstand an. Reduzierte Bewegung wird berücksichtigt.
+- **Weitere Bedienelemente:** Eigene Datums-/Monatswähler, Tooltips und Textmenüs
+  sowie passende Suchfeld- und Zahlensteuerungen im AURUM-Design.
+- **Kompaktere Einstellungen:** Akzentfarben als horizontales Karussell, bedienbar
+  per Mausrad, Pfeilen und Tastatur. Einsatzfavoriten erscheinen als kompakte
+  Liste; die Bearbeitung lässt sich aufklappen.
+- **Klarer Einstieg:** „Zum Tracker“ ist die Hauptaktion am Ende der Einrichtung.
+  Der Einstiegsabschnitt entfällt in den Einstellungen. Die Übersicht heißt
+  jetzt „AURUM - Dein Tracker“.
+- **Kalender:** „Winning Days“ heißt auf Deutsch „Gewinntage“. Das Verhältnis
+  **X / X** steht in einer Zeile; der Zusatz „entschiedene Tage“ entfällt.
+  PNG-/PDF-Exporte übernehmen die Anpassung.
+
+Alle neuen Bedienelemente stehen auf Deutsch und Englisch zur Verfügung.
+Windows-Fenstersteuerung, Dateidialoge und externe Analyseseiten behalten ihre
+jeweilige System- bzw. Anbieteroberfläche.
+
+## Update
+
+1. Ein JSON-Backup in den Einstellungen exportieren.
+2. AURUM vollständig schließen.
+3. Das neue Paket entpacken und die neue **AURUM.exe** verwenden.
+
+Dein vorhandenes Journal wird auf demselben Windows-Benutzerkonto weiterverwendet.
+Datenpfad, Journalformat und Finanzberechnungen bleiben gegenüber Beta 2 gleich.
+Von Beta 1 gilt weiterhin die in Beta 2 dokumentierte Übernahme des Datenordners.
+
+## Prüfstatus
+
+- Die freigegebene Testfassung besteht 31 JavaScript-Suites und Browserprüfungen.
+  Der Release-Build erhält zusätzlich Versions-, Sprach- und Layoutprüfungen.
+- Der Projektinhaber hat die Testfassung freigegeben. Eine umfassende native
+  Windows-/WebView2-Abnahme bleibt separat offen.
+- Weiterhin eine Beta ohne digitale Signatur; es liegt keine neue unabhängige
+  Sicherheitsfreigabe vor. Keine Cloud-Synchronisation enthalten.
+
+---
+
 # AURUM v0.1.0-beta.2
 
 **Zweite öffentliche Beta · Windows 10/11 · 64 Bit · Ohne Setup**

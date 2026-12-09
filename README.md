@@ -14,7 +14,7 @@
   <a href="./RELEASE_NOTES.md">Versionshinweise</a>
 </p>
 
-<p><sub>Aktuelle Version: v0.1.0-beta.2</sub></p>
+<p><sub>Aktuelle Version: v0.1.0-beta.3</sub></p>
 
 </div>
 
@@ -30,6 +30,12 @@ Eine ruhige Oberfläche, anpassbare Akzentfarben und klar gegliederte Ansichten
 halten deine Ergebnisse im Mittelpunkt. Das Journal funktioniert ohne eigenes
 AURUM-Konto und ohne laufenden Server.
 
+## Neu in v0.1.0-beta.3
+
+Moderne Auswahlmenüs, stabile Filter und flüssige Kennzahlen. Dazu kommen eigene
+Datumswähler, kompaktere Einstellungen und eine klarere Gewinntage-Anzeige im
+Kalender. Die Menüvorbereitung verbessert das erste Öffnen der Filter.
+
 ## Funktionen
 
 | Bereich | Was du damit machen kannst |
@@ -37,11 +43,11 @@ AURUM-Konto und ohne laufenden Server.
 | **Übersicht** | Anzahl deiner Wetten, W–L-Bilanz, Trefferquote, Nettoprofit und offene Wetten auf einen Blick. |
 | **Einzel- & Kombiwetten** | Wetten erfassen, bearbeiten und duplizieren. Kombis mit 2–20 Tipps und automatischer Gesamtquote anlegen. |
 | **Schnelle Ergebnisse** | Offene Einzelwetten und Kombitipps per **W**, **L** oder **S** abrechnen. Bestehende Ergebnisse über „Bearbeiten“ korrigieren. |
-| **Kalender** | Tagesergebnisse, Monatsbilanz, Winning Days und Jahresübersicht ansehen. Einen Tag anklicken, um seine Wetten zu öffnen. |
+| **Kalender** | Tagesergebnisse, Monatsbilanz, Gewinntage und Jahresübersicht ansehen. Einen Tag anklicken, um seine Wetten zu öffnen. |
 | **Profitverlauf** | Eine interaktive Gewinnkurve mit Tageswerten und Gesamtstand öffnen. Der Chart hat einen eigenen Zeitraumfilter. |
-| **Filter** | Nach Suchbegriff, Sportart, Ergebnis und Zeitraum filtern. Aktive Filter einzeln über ihre Labels entfernen. |
+| **Filter** | Ab drei Zeichen nach Suchbegriff sowie nach Sportart, Ergebnis und Zeitraum filtern. Aktive Filter einzeln über ihre Labels entfernen. |
 | **Exporte & Backups** | Kalender als PNG oder PDF und Wettdaten als CSV exportieren. Das Journal über JSON sichern oder wiederherstellen. |
-| **Personalisierung** | Deutsch und Englisch, 14 Akzentfarben, 10 Währungen und frei anpassbare Einsatzfavoriten. |
+| **Personalisierung** | Deutsch und Englisch, 14 Akzentfarben im Karussell, 10 Währungen und kompakte, frei anpassbare Einsatzfavoriten. |
 | **Analysen** | Analyseseiten in Tabs öffnen, umsortieren und persönliche Webseiten mit eigener Beschreibung ergänzen. |
 
 **Die Kennzahlen der Übersicht folgen deinen aktiven Wettfiltern.** Der
@@ -137,7 +143,7 @@ Verschieben des Programmordners übertragen und ist nicht verschlüsselt.
 
 ### Datenordner beim Update auf Beta 2
 
-Beim ersten Start von v0.1.0-beta.2 wird der bisherige Ordner
+Beim ersten Start von v0.1.0-beta.3 wird der bisherige Ordner
 `%LOCALAPPDATA%\AURUM-Desktop` vollständig in **AURUM . Wettjournal** umbenannt.
 Journal, Backups, gespeicherte Analysen und lokale Browserprofile werden
 übernommen. Es werden keine zwei befüllten Ordner automatisch zusammengeführt.
