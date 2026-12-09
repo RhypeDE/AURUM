@@ -1,3 +1,76 @@
+# AURUM v0.1.0-beta.2
+
+**Zweite öffentliche Beta · Windows 10/11 · 64 Bit · Ohne Setup**
+
+Dieses Update ergänzt persönliche Einsatzfavoriten, eigene Beschreibungen für
+Analyseseiten und Versionsinformationen in den Einstellungen.
+
+## Neu
+
+- **Eigene Einsatzfavoriten:** Die komplette Schnellbetragszeile in den
+  Einstellungen gestalten. Beträge hinzufügen, ändern, entfernen und umsortieren;
+  bis zu zwölf verschiedene Beträge, auch mit Nachkommastellen. Die Liste kann
+  vollständig ausgeblendet und die Vorlage jederzeit wiederhergestellt werden.
+- **Kleinere Einsatzbeträge:** Die Vorlage enthält jetzt
+  **5, 10, 15, 20, 25, 50, 100, 250 und 500** in der gewählten Journalwährung.
+- **Beschreibung für Analyseseiten:** Unter „Analysen verwalten“ einen eigenen
+  Text mit bis zu 160 Zeichen eintragen. Er erscheint direkt unter dem Namen
+  der Seite. Das funktioniert auch bei bestehenden Einträgen. Eigene Texte
+  bleiben beim Sprachwechsel unverändert.
+- **Über AURUM:** Version, MIT-Lizenz und ausklappbare lokale Versionshinweise
+  direkt in den Einstellungen. Alle neuen Bedienelemente sind auch auf Englisch
+  verfügbar.
+
+## Geändert
+
+- Der lokale Datenordner heißt jetzt **AURUM . Wettjournal**.
+- Bestehende Daten werden beim ersten Start aus dem bisherigen Ordner
+  **AURUM-Desktop** übernommen, einschließlich Journal, Sicherungen,
+  gespeicherter Analyseseiten und lokaler Browserprofile.
+- Einsatzfavoriten bleiben nach einem Neustart erhalten und sind Bestandteil
+  des JSON-Backups. Änderungen werden erst mit „Favoriten speichern“ übernommen.
+- Änderungen an einer Analysebeschreibung erhalten bereits geöffnete Tabs.
+
+## Update von v0.1.0-beta.1
+
+1. In der bisherigen Version ein **JSON-Backup exportieren** und separat aufbewahren.
+2. **Alle AURUM-Fenster schließen** und kurz warten, bis auch die Browserprozesse
+   beendet sind.
+3. Das vollständige neue Programmpaket entpacken und die neue **AURUM.exe** starten.
+4. Wetten, Bilanz und Analyseseiten prüfen. Nach der Ordnerübernahme bitte nur noch
+   die neue EXE verwenden; ältere Versionen kennen den neuen Datenpfad nicht.
+
+Neuer Speicherort:
+
+```text
+%LOCALAPPDATA%\AURUM . Wettjournal\Daten\journal.json
+```
+
+Falls alter und neuer Ordner bereits Daten enthalten, führt AURUM sie nicht
+zusammen und überschreibt nichts. Bei einem Fehler beim Umbenennen bleibt der
+alte Datenbestand erhalten; der Start wird mit einem Hinweis abgebrochen.
+**Keine Datenordner löschen, um eine solche Meldung zu umgehen.**
+
+## Prüfstatus und bekannte Einschränkungen
+
+- 26 JavaScript-Funktionssuites, native Go-Tests, Windows-x64-Build und die
+  Browser-Layoutprüfungen in Deutsch und Englisch bestehen.
+- Die praktische Übernahme mit einem echten Windows-/WebView2-Profil steht
+  noch aus. Automatisierte Tests ersetzen diese Abnahme nicht.
+- Weiterhin eine **Beta ohne digitale Signatur**. Frühere Antivirusmeldungen
+  sind noch nicht abschließend geklärt; für diesen Build liegt keine unabhängige
+  Malware-Freigabe vor.
+- Das Journal bleibt lokal und unverschlüsselt; Cloud-Synchronisation ist nicht
+  enthalten. Die Finanzberechnung und das Journalformat bleiben unverändert.
+
+## Rückmeldungen
+
+Bitte AURUM-Version, Windows-Version und die Schritte zum Nachstellen nennen.
+Persönliche Angaben aus Screenshots entfernen und keine Journaldateien,
+Backups, Browserprofile oder Zugangsdaten öffentlich hochladen.
+
+---
+
 # AURUM v0.1.0-beta.1
 
 **Erste öffentliche Beta · Windows 10/11 · 64 Bit · Ohne Setup**

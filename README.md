@@ -14,7 +14,7 @@
   <a href="./RELEASE_NOTES.md">Versionshinweise</a>
 </p>
 
-<p><sub>Aktuelle Version: v0.1.0-beta.1</sub></p>
+<p><sub>Aktuelle Version: v0.1.0-beta.2</sub></p>
 
 </div>
 
@@ -41,8 +41,8 @@ AURUM-Konto und ohne laufenden Server.
 | **Profitverlauf** | Eine interaktive Gewinnkurve mit Tageswerten und Gesamtstand öffnen. Der Chart hat einen eigenen Zeitraumfilter. |
 | **Filter** | Nach Suchbegriff, Sportart, Ergebnis und Zeitraum filtern. Aktive Filter einzeln über ihre Labels entfernen. |
 | **Exporte & Backups** | Kalender als PNG oder PDF und Wettdaten als CSV exportieren. Das Journal über JSON sichern oder wiederherstellen. |
-| **Personalisierung** | Zwischen Deutsch und Englisch wechseln sowie aus 14 Akzentfarben und 10 Währungen wählen. |
-| **Analysen** | Analyseseiten in eigenen Tabs öffnen, Tabs umsortieren und persönliche Webseiten ergänzen. |
+| **Personalisierung** | Deutsch und Englisch, 14 Akzentfarben, 10 Währungen und frei anpassbare Einsatzfavoriten. |
+| **Analysen** | Analyseseiten in Tabs öffnen, umsortieren und persönliche Webseiten mit eigener Beschreibung ergänzen. |
 
 **Die Kennzahlen der Übersicht folgen deinen aktiven Wettfiltern.** Der
 Profitverlauf verwendet seine eigene Auswahl und startet bei jedem Öffnen mit
@@ -60,7 +60,8 @@ Falls die Runtime fehlt, zeigt AURUM beim Start einen Hinweis und bietet die
 
 ### AURUM starten
 
-1. Lade dieses Repository als ZIP herunter und entpacke es vollständig. So bleiben
+1. Lade das vollständige Programmpaket der gewünschten Version im Bereich **Releases**
+   herunter und entpacke es vollständig. So bleiben
    die EXE, die LICENSE-Datei und der Lizenzen-Ordner zusammen.
 2. Öffne den entpackten Ordner und starte **AURUM.exe**.
 3. Wähle bei der Ersteinrichtung deine **Sprache, Akzentfarbe und Währung**.
@@ -97,6 +98,18 @@ Bei einem Cashout oder einem abweichenden Ergebnis kannst du über
 **„Profit Override“** den tatsächlichen **Nettoprofit nach Einsatz** erfassen.
 Trage dort nicht die gesamte Auszahlung ein.
 
+### Deine Einsatzfavoriten
+
+Unter **Einstellungen → Deine Einsatzfavoriten** passt du die gesamte Zeile
+mit den Schnellbeträgen an: hinzufügen, bearbeiten, entfernen und umsortieren.
+Bis zu zwölf verschiedene Beträge sind möglich, auch mit Nachkommastellen.
+Eine leere Liste blendet die Zeile aus. **„Vorlage verwenden“** lädt die neun
+vorgegebenen Beträge; **„Favoriten speichern“** übernimmt die Änderungen.
+Die Favoriten bleiben lokal gespeichert und sind im JSON-Backup enthalten.
+
+Unter **„Über AURUM“** findest du die installierte Version, Lizenz und die
+Versionshinweise direkt in der Anwendung.
+
 ### Zahlen richtig einordnen
 
 - **Gewonnen:** Einsatz × (Quote − 1)
@@ -115,12 +128,26 @@ nicht um; er ändert ihre Währungskennzeichnung und Darstellung.
 Dein Journal wird lokal in deinem Windows-Benutzerkonto gespeichert:
 
 ```text
-%LOCALAPPDATA%\AURUM-Desktop\Daten\journal.json
+%LOCALAPPDATA%\AURUM . Wettjournal\Daten\journal.json
 ```
 
 Über **Einstellungen → Datenordner öffnen** erreichst du den Speicherort direkt.
 Die Datendatei liegt getrennt von der EXE. Sie wird nicht durch das Kopieren oder
 Verschieben des Programmordners übertragen und ist nicht verschlüsselt.
+
+### Datenordner beim Update auf Beta 2
+
+Beim ersten Start von v0.1.0-beta.2 wird der bisherige Ordner
+`%LOCALAPPDATA%\AURUM-Desktop` vollständig in **AURUM . Wettjournal** umbenannt.
+Journal, Backups, gespeicherte Analysen und lokale Browserprofile werden
+übernommen. Es werden keine zwei befüllten Ordner automatisch zusammengeführt.
+Falls beide bereits Daten enthalten oder der Umzug scheitert, stoppt AURUM mit
+einem Hinweis und überschreibt die vorhandenen Daten nicht.
+
+Exportiere vor dem Wechsel ein JSON-Backup, schließe alle AURUM-Fenster und
+verwende nach der Übernahme ausschließlich die neue EXE. Ältere EXEs kennen
+nur den alten Speicherort. Der Umzug muss noch unter Windows mit einem echten
+Profil praktisch geprüft werden; die automatisierten Migrationstests bestehen.
 
 ### Wie sichere ich mein Journal?
 
@@ -152,7 +179,8 @@ Neue Einrichtungen beginnen mit diesen fünf Anbietern:
 **Flashscore · OddsFilter · RotoWire · StatIQ · Backed By Stats**
 
 Über **„Analysen verwalten“** kannst du eigene öffentliche HTTPS-Webseiten
-hinzufügen, Namen und Adressen bearbeiten sowie die Reihenfolge ändern.
+hinzufügen, Namen und Adressen bearbeiten sowie die Reihenfolge ändern sowie eigene Beschreibungen mit bis zu 160 Zeichen
+hinterlegen. Eigene Beschreibungen bleiben beim Sprachwechsel unverändert.
 Gespeicherte persönliche Listen bleiben bei Updates erhalten. Outlier gehört
 nicht mehr zur neuen Standardliste, kann aber weiterhin manuell ergänzt werden.
 
