@@ -1,0 +1,59 @@
+{
+  "project": "AURUM",
+  "repository": "RhypeDE/AURUM-Bet-Tracker",
+  "recordedOn": "2026-12-11",
+  "lastVerifiedRelease": "v0.1.0-beta.5",
+  "repositoryPaths": {
+    "appSource": "app",
+    "readmeEnglish": "README.md",
+    "readmeGerman": "docs/README.de.md",
+    "guideEnglish": "docs/GUIDE.en.md",
+    "guideGerman": "docs/GUIDE.de.md",
+    "releaseNotes": "RELEASE_NOTES.md",
+    "websiteEntry": "index.html",
+    "licenses": [
+      "LICENSE",
+      "Lizenzen"
+    ]
+  },
+  "deliveryFolders": {
+    "repositoryUpdate": "Repository",
+    "releaseAssets": "Release",
+    "instructions": "GITHUB-ANLEITUNG.txt"
+  },
+  "releaseAssets": {
+    "exe": "AURUM.exe",
+    "portableZip": "AURUM-v{version}-Windows-x64.zip",
+    "checksums": "SHA256SUMS.txt"
+  },
+  "defaultLanguage": "en",
+  "releaseNotesGermanInDetails": true,
+  "unpackedSourceInApp": true,
+  "sourceZipAtRepositoryRoot": false,
+  "exeAtRepositoryRoot": false,
+  "extraReadmeEnglishAlias": false,
+  "uploadInstructionsAlsoInChat": true,
+  "automaticPublishing": false,
+  "publishWebsiteAfterReleaseAsset": true,
+  "documentationOnlyUpdateNeedsAppRelease": false,
+  "preserveJournalDataAndFolder": true,
+  "website": {
+    "currentEntry": "index.html",
+    "pagesFolderSettingNotRead": true,
+    "doNotMoveWithoutCoordinatingPagesSetting": true,
+    "selfContainedBuiltHtml": true,
+    "noVideoDemo": true
+  },
+  "screenshots": {
+    "sameJournalAcrossImages": true,
+    "period": "December 2024",
+    "realHistoricalFixturesAndArchivedOdds": true,
+    "picksAndStakesClearlyIllustrative": true,
+    "includeLosingDays": true,
+    "stakeRangeEUR": [
+      25,
+      50
+    ]
+  },
+  "workflowDocument": "docs/RELEASE_WORKFLOW.md"
+}
