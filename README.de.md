@@ -4,7 +4,7 @@
 <h1 align="center">AURUM</h1>
 <p align="center"><strong>Dein privates Wettjournal für Windows.</strong><br>Jede Wette. Jedes Ergebnis.</p>
 <p align="center">Windows 10/11 · Lokale Speicherung · Kostenlos &amp; Open Source</p>
-<p align="center"><a href="https://github.com/RhypeDE/AURUM/releases">Versionen</a> · <a href="docs/GUIDE.de.md">Anleitung</a> · <a href="RELEASE_NOTES.md">Änderungen</a> · <a href="https://github.com/RhypeDE/AURUM/issues">Feedback</a></p>
+<p align="center"><a href="https://github.com/RhypeDE/AURUM-Bet-Tracker/releases">Versionen</a> · <a href="docs/GUIDE.de.md">Anleitung</a> · <a href="RELEASE_NOTES.md">Änderungen</a> · <a href="https://github.com/RhypeDE/AURUM-Bet-Tracker/issues">Feedback</a></p>
 
 ![AURUM-Übersicht mit Wettbilanz, Profit und Filtern](docs/assets/aurum-overview.png)
 
@@ -18,7 +18,7 @@
 
 ## In drei Schritten starten
 
-1. **[Versionen](https://github.com/RhypeDE/AURUM/releases)** öffnen und eine Version auswählen.
+1. **[Versionen](https://github.com/RhypeDE/AURUM-Bet-Tracker/releases)** öffnen und eine Version auswählen.
 2. **AURUM.exe** herunterladen und starten. Kein Setup erforderlich.
 3. Sprache, Währung und Akzent wählen und die erste Wette eintragen.
 
@@ -27,6 +27,8 @@ Benötigt **Windows 10/11 mit 64 Bit** und die **Microsoft Edge WebView2 Runtime
 <details>
 <summary><strong>Weitere Funktionen & Einblicke</strong></summary>
 
+- Einzelne Tipps und ausgewertete Scheine als hochwertige PNG-Karten teilen.
+- Getrennte Spiel-/Spielereingabe mit passenden Spielermärkten, auch für Kombis.
 - Analyseseiten in Tabs, auch mit eigenen Links und Beschreibungen.
 - Deutsch und Englisch, Akzentfarben und persönliche Einsatzfavoriten.
 - Kalender als PNG/PDF, Wettdaten als CSV und JSON-Sicherungen.
@@ -55,8 +57,9 @@ Dein Journal liegt lokal, getrennt von der Programmdatei:
 
 Kein AURUM-Konto und keine Cloud-Synchronisation. Das Journal funktioniert offline; Analyseseiten benötigen Internet. Die lokale Datei ist unverschlüsselt. Automatische lokale Sicherungen und JSON-Export/-Wiederherstellung sind vorhanden.
 
-Vor einem Update ein JSON-Backup exportieren, AURUM schließen und die EXE ersetzen. Beta 4 verwendet den Datenordner und das Journalformat von Beta 3 weiter. Details zu Währungen, Testlabor und Updates stehen in der [Anleitung](docs/GUIDE.de.md).
+Vor einem Update ein JSON-Backup exportieren, AURUM schließen und die EXE ersetzen. Beta 5 verwendet den bisherigen Datenordner und das Journalformat 5 weiter; optionale Heim-/Auswärtsfelder kommen hinzu. Details zu Währungen, Testlabor und Updates stehen in der [Anleitung](docs/GUIDE.de.md).
 
 </details>
 
 [MIT-Lizenz](LICENSE) · [Fremdkomponenten](Lizenzen) · Vollständiger Quellcode in `AURUM-Quellcode.zip`
+
