@@ -1,0 +1,14 @@
+<dialog id="onboarding-dialog" class="onboarding-dialog" aria-labelledby="onboarding-title">
+  <div class="modal-head"><div><div class="modal-kicker">AURUM · Beta</div><h2 id="onboarding-title">Willkommen bei AURUM</h2></div><button class="icon-btn" type="button" data-onboarding="close" aria-label="Einrichtung schließen"><span data-icon="close"></span></button></div>
+  <div class="modal-body">
+    <ol class="setup-progress" aria-label="Einrichtungsschritte"><li id="setup-step-one" aria-current="step"><span>1</span>Deine Einstellungen</li><li id="setup-step-two"><span>2</span>Bereit für dein Journal</li></ol>
+    <section id="setup-preferences"><p class="setup-intro">Ein paar Einstellungen, dann gehört das Journal dir. Du kannst alles später ändern.</p>
+      <div class="setup-fields"><div><label for="setup-language">Sprache</label><select id="setup-language"><option value="de">Deutsch</option><option value="en">English</option></select></div><div><label for="setup-currency">Währung</label><select id="setup-currency" aria-describedby="setup-currency-hint"></select><p id="setup-currency-hint" class="field-help">Eine gemeinsame Währung für dein Journal. Beträge werden nicht umgerechnet.</p></div></div>
+      <fieldset class="setup-accent"><legend>Dein Akzent</legend><div class="theme-palette" id="setup-themes"></div></fieldset>
+      <p class="setup-local"><span data-icon="shield"></span>Dein Wettjournal bleibt lokal auf deinem Gerät. Du brauchst kein AURUM-Konto.</p>
+    </section>
+    <section id="setup-guide" class="hidden" aria-labelledby="setup-guide-title"><h3 id="setup-guide-title" tabindex="-1">Alles bereit. So startest du.</h3><div class="setup-guide-grid"><article><span data-icon="plus"></span><h4>Wette eintragen</h4><p>Match, Tipp, Quote und Einsatz erfassen. Einzelwetten und Kombis passen in dasselbe Journal.</p></article><article><span data-icon="check"></span><h4>Ergebnis festhalten</h4><p>Offene Wetten direkt mit W, L oder S abrechnen. Korrekturen bleiben über Bearbeiten möglich.</p></article><article><span data-icon="calendar"></span><h4>Bilanz verfolgen</h4><p>Übersicht, Kalender und Profitverlauf zeigen deine erfassten Ergebnisse.</p></article></div><p class="setup-local">Die Demo kannst du mit Beispieldaten ausprobieren. Deine eigenen Wetten bleiben dabei unverändert.</p></section>
+    <p id="setup-error" class="form-error" role="alert"></p>
+  </div>
+  <div class="modal-foot setup-footer"><button class="btn ghost" id="setup-back" data-onboarding="back" type="button">Später einrichten</button><button class="btn ghost hidden" id="setup-demo" data-onboarding="demo" type="button">Demo ausprobieren</button><button class="btn primary" id="setup-next" data-onboarding="next" type="button">Weiter</button><button class="btn primary hidden" id="setup-tracker" data-onboarding="tracker" type="button">Zum Tracker</button></div>
+</dialog>

@@ -1,0 +1,29 @@
+AURUM v0.1.0-beta.5 — finale Ergänzungen, 10.12.2026
+
+BESTANDEN
+38 JS-Funktionssuites einschließlich neuer Spieler-Marktprüfung für alle Sportarten.
+Einzel-/Kombi-Eingabe, Bearbeiten, kompatible Sportwechsel, getrennte Rollenentwürfe,
+Altbestand, Neustart, Quoten/Abrechnung, JSON-Sicherungen, Sprache und Währungen.
+Echter Chromium: Spiel-/Spielerwetten, gemischte Kombis, sämtliche Marktlisten,
+PNG-Export, Englisch/Deutsch, responsive Formulare 390/760/1024/1440 px.
+Native Go-Tests mit echter Dateispeicherung: sämtliche neuen Marktarten werden
+anhand derselben JS-validierten Testdaten akzeptiert und unverändert geladen.
+Windows-vet, Windows-x64-GUI-Cross-Build und PE-/Ressourcenprüfung bestanden.
+Eingebettete Oberfläche entspricht exakt dem geprüften Quellcode.
+Finanzberechnung, Datenordner, Journalversion 5, native Brücke und Browsercode
+bleiben erhalten. Die Recherche fügt keine neue API oder Netzwerkanbindung hinzu.
+
+WEBSITE
+Alle Downloadlinks zeigen auf v0.1.0-beta.5/AURUM.exe. Angezeigte Prüfsumme und
+Dateigröße entsprechen exakt der beiliegenden EXE. Screenshots zeigen Beta 5
+mit demselben historischen Beispieljournal (Dezember 2024, +78 €).
+14 responsive Sprach-/Breitenkombinationen, Screenshot-Tabs, Zoom, Fokus, Menüs,
+englische Standardsprache, reduzierte Bewegung und geneigter Rahmen geprüft.
+
+GRENZEN
+Oberflächentests nutzen eine kontrollierte native Schnittstelle; Go-Speichertests
+echte temporäre Testdateien. Kein privates Journal wurde gelesen oder verändert.
+Die tatsächliche EXE und ihre Systemdialoge wurden hier nicht unter Windows/
+WebView2 ausgeführt. Vor Veröffentlichung einmal praktisch unter Windows starten.
+Keine digitale Signatur oder neue unabhängige Sicherheitszertifizierung.
+Es wurde nichts auf GitHub hochgeladen oder live geschaltet.

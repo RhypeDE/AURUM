@@ -1,0 +1,58 @@
+{
+  "match": true,
+  "player": true,
+  "mixedCombo": true,
+  "edit": true,
+  "legacyUnchanged": true,
+  "noExportWrites": true,
+  "widths": [
+    1440,
+    1024,
+    760,
+    390
+  ],
+  "english": true,
+  "playerCatalogues": {
+    "Fußball": [
+      "Tore",
+      "Assists",
+      "Schüsse",
+      "Schüsse aufs Tor",
+      "Pässe",
+      "Tackles"
+    ],
+    "Basketball": [
+      "Punkte",
+      "Rebounds",
+      "Assists",
+      "PRA",
+      "Assists + Rebounds",
+      "Dreier",
+      "Steals",
+      "Blocks",
+      "Ballverluste"
+    ],
+    "Handball": [
+      "Tore"
+    ],
+    "Eishockey": [
+      "Tore",
+      "Assists",
+      "Scorerpunkte",
+      "Schüsse aufs Tor",
+      "Torwartparaden",
+      "Powerplay-Punkte",
+      "Geblockte Schüsse"
+    ],
+    "Tennis": [
+      "Asse",
+      "Doppelfehler"
+    ],
+    "E-Sport": [
+      "Kills",
+      "Headshots"
+    ],
+    "Sonstiges": []
+  },
+  "errors": []
+}

@@ -1,0 +1,37 @@
+[
+  {
+    "id": "flashscore",
+    "name": "Flashscore",
+    "mark": "FS",
+    "url": "https://www.flashscore.de",
+    "description": "Ergebnisse & Spielpläne"
+  },
+  {
+    "id": "oddsfilter",
+    "name": "OddsFilter",
+    "mark": "OF",
+    "url": "https://oddsfilter.com",
+    "description": "Fußball · Quotenfilter"
+  },
+  {
+    "id": "rotowire",
+    "name": "RotoWire",
+    "mark": "RW",
+    "url": "https://www.rotowire.com/basketball/projected-minutes.php",
+    "description": "NBA · Projected Minutes"
+  },
+  {
+    "id": "statiq",
+    "name": "StatIQ",
+    "mark": "IQ",
+    "url": "https://www.statiqsports.com",
+    "description": "Spieler-Projektionen"
+  },
+  {
+    "id": "backedbystats",
+    "name": "Backed By Stats",
+    "mark": "BBS",
+    "url": "https://backedbystats.com/nba/",
+    "description": "NBA · Trefferquoten & Trends"
+  }
+]

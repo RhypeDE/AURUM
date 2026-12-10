@@ -1,0 +1,16 @@
+AURUM Beta 5 — Windows-Abnahme
+
+[ ] JSON-Backup exportieren, alte App schließen, neue EXE starten.
+[ ] Vorhandenes Journal, Favoriten, Analysen und Einstellungen erhalten.
+[ ] Spielwette: zwei Teams eingeben; zusammengesetzter Name stimmt.
+[ ] Spielerwette: einzelnes Namensfeld; kein zusätzlicher Bindestrich.
+[ ] Wechsel zwischen beiden Eingaben behält die Entwürfe.
+[ ] Gemischte Kombi erstellen, bearbeiten, speichern und nach Neustart prüfen.
+[ ] Uneindeutigen Altbestand bearbeiten: alte Beschreibung bleibt erhalten.
+[ ] PNG: Bindestrich exakt mittig, gleich große Teamnamen, Tipp darunter.
+[ ] Gewonnen/verloren/Storno, manuelle Werte und Cashout prüfen.
+[ ] Native PNG-Speicherung, Abbrechen und Wiederholung prüfen.
+[ ] JSON-Backup exportieren/einlesen: getrennte Felder erhalten.
+[ ] Kalender, Studio, Filter, Profitverlauf und Analysen weiterhin bedienen.
+
+Keine echten Journale ungeschwärzt zur Fehlermeldung veröffentlichen.

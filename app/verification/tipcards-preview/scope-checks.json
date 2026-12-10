@@ -1,0 +1,10 @@
+{
+  "base": "v0.1.0-beta.4",
+  "preview": "0.1.0-beta.5-preview.1",
+  "nativeCoreStorageAndBridgeUnchanged": true,
+  "protectedFiles": 136,
+  "versionConstantOnlyMainChange": true,
+  "publishedExeUnchanged": true,
+  "betDuplicationRemoved": true,
+  "publishedToGithub": false
+}

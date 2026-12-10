@@ -1,0 +1,17 @@
+/AURUM*.exe
+/*.zip
+/build/
+/dist/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+/journal.json
+/AURUM.log
+/Daten/
+/Analysen/
+/Analyseprofil/
+/Browsercache/
+
+/AURUM . Wettjournal/
+/AURUM-Desktop/

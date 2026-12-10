@@ -1,0 +1,33 @@
+const fs=require('node:fs'),assert=require('node:assert/strict');const {JSDOM}=require(process.env.AURUM_JSDOM_PATH||'jsdom');
+async function main(){
+ const d=new JSDOM('',{runScripts:'outside-only'}),w=d.window,calls=[];let rejectAck=false;
+ w.aurumRPC=async(token,operation,payload,revision,recover)=>{calls.push({token,operation,payload,revision,recover});if(operation==='load')return {revision:'one'};if(operation==='save')return {revision:'two'};if(operation==='analysis-catalog-load')return {revision:'sites-one',sites:[]};if(operation==='analysis-open'){if(rejectAck)throw Error('Auftrag abgelehnt');return true;}return true;};
+ w.eval(fs.readFileSync(__dirname+'/native_bridge.js','utf8').replace('/*__SESSION_TOKEN__*/""','"test-token"'));
+ assert.equal(w.token,undefined);assert.ok(Object.isFrozen(w.aurumDesktop));await w.aurumDesktop.load();
+ const first=w.aurumDesktop.analysisOpen('outlier',{x:10,y:180,width:800,height:500});const request=JSON.parse(calls.at(-1).payload);
+ let settled=false;first.then(()=>settled=true);await Promise.resolve();assert.equal(settled,false);
+ w.dispatchEvent(new w.CustomEvent('aurum-analysis-open-result',{detail:{requestId:'other',result:{ready:true}}}));await Promise.resolve();assert.equal(settled,false);
+ w.dispatchEvent(new w.CustomEvent('aurum-analysis-open-result',{detail:{requestId:request.requestId,result:{ready:true,site:'outlier'}}}));assert.equal((await first).site,'outlier');
+ const second=w.aurumDesktop.analysisOpen('rotowire',{},true);const retryRequest=JSON.parse(calls.at(-1).payload);const id=retryRequest.requestId;assert.equal(retryRequest.fresh,true);
+ w.dispatchEvent(new w.CustomEvent('aurum-analysis-open-result',{detail:{requestId:id,error:'WebView2 nicht bereit'}}));await assert.rejects(second,/nicht bereit/);
+ rejectAck=true;await assert.rejects(w.aurumDesktop.analysisOpen('statiq',{}),/abgelehnt/);
+ await w.aurumDesktop.clipboardRead();assert.equal(calls.at(-1).operation,'clipboard-read');assert.equal(calls.at(-1).revision,'one');await w.aurumDesktop.clipboardWrite('Tatum · ä');assert.equal(calls.at(-1).operation,'clipboard-write');assert.equal(calls.at(-1).payload,'Tatum · ä');assert.equal(calls.at(-1).revision,'one');
+ await w.aurumDesktop.setLanguage('en');assert.equal(calls.at(-1).operation,'language');assert.equal(calls.at(-1).payload,'en');assert.equal(calls.at(-1).revision,'one');
+ let closed=false;const close=w.aurumDesktop.analysisClose('outlier').then(result=>{closed=true;return result;});
+ assert.equal(calls.at(-1).operation,'analysis-close');const closeRequest=JSON.parse(calls.at(-1).payload);assert.equal(closeRequest.site,'outlier');assert.equal(calls.at(-1).revision,'one');
+ await Promise.resolve();assert.equal(closed,false,'Close ACK must wait for native completion');
+ w.dispatchEvent(new w.CustomEvent('aurum-analysis-open-result',{detail:{requestId:closeRequest.requestId,result:true}}));await Promise.resolve();assert.equal(closed,false,'Wrong operation cannot complete a close');
+ w.dispatchEvent(new w.CustomEvent('aurum-analysis-close-result',{detail:{requestId:'unknown',result:true}}));await Promise.resolve();assert.equal(closed,false);
+ w.dispatchEvent(new w.CustomEvent('aurum-analysis-close-result',{detail:{requestId:closeRequest.requestId,result:true}}));assert.equal(await close,true);
+ const closeError=w.aurumDesktop.analysisClose('rotowire');const closeID=JSON.parse(calls.at(-1).payload).requestId;
+ w.dispatchEvent(new w.CustomEvent('aurum-analysis-close-result',{detail:{requestId:closeID,error:'Close unavailable'}}));await assert.rejects(closeError,/Close unavailable/);
+ await w.aurumDesktop.analysisCatalogLoad();assert.equal(calls.at(-1).revision,'one');
+ const catalog=w.aurumDesktop.analysisCatalogSave([]);const catalogRequest=JSON.parse(calls.at(-1).payload);assert.equal(catalogRequest.expected,'sites-one');assert.equal(calls.at(-1).revision,'one');
+ let catalogDone=false;catalog.then(()=>catalogDone=true);w.dispatchEvent(new w.CustomEvent('aurum-analysis-open-result',{detail:{requestId:catalogRequest.requestId,result:{}}}));await Promise.resolve();assert.equal(catalogDone,false);
+ w.dispatchEvent(new w.CustomEvent('aurum-analysis-catalog-result',{detail:{requestId:catalogRequest.requestId,result:{sites:[],revision:'sites-two'}}}));await catalog;
+ const failedCatalog=w.aurumDesktop.analysisCatalogSave([]);const failedCatalogRequest=JSON.parse(calls.at(-1).payload);assert.equal(failedCatalogRequest.expected,'sites-two');assert.equal(calls.at(-1).revision,'one');
+ w.dispatchEvent(new w.CustomEvent('aurum-analysis-catalog-result',{detail:{requestId:failedCatalogRequest.requestId,error:'Save rejected'}}));await assert.rejects(failedCatalog,/Save rejected/);
+ await w.aurumDesktop.analysisHide();assert.equal(calls.at(-1).revision,'one');await w.aurumDesktop.save('{}',false);await w.aurumDesktop.analysisExternal('flashscore');assert.equal(calls.at(-1).revision,'two');assert.ok(calls.every(c=>c.token==='test-token'));
+ w.close();console.log('PASS: asynchronous native opening, request correlation, failure propagation, token closure and journal revision isolation.');
+}
+main().catch(e=>{console.error(e);process.exit(1);});

@@ -1,0 +1,14 @@
+<dialog id="studio-dialog" class="studio-dialog" aria-labelledby="studio-title">
+ <div class="modal-head"><div><div class="modal-kicker">AURUM Studio</div><h2 id="studio-title">Ergebnisse gestalten</h2></div><button class="icon-btn" data-studio-action="close" aria-label="Schließen"><span data-icon="close"></span></button></div>
+ <div class="modal-body studio-layout"><section class="studio-options">
+  <label for="studio-date">Datum im gewünschten Zeitraum</label><input id="studio-date" type="date" min="1900-01-01" max="2200-12-31">
+  <label for="studio-period">Zeitraum</label><select id="studio-period"><option value="month">Monat</option><option value="week">Woche</option><option value="day">Tag</option></select>
+  <p id="studio-range" class="studio-range" data-user-text></p>
+  <label for="studio-template">Vorlage</label><select id="studio-template"><option value="calendar">Kalender</option><option value="curve">Profitkurve</option><option value="summary">Bilanz</option></select>
+  <label for="studio-format">Format</label><select id="studio-format"><option value="square">Beitrag · 1:1</option><option value="story">Story · 9:16</option></select>
+  <label class="studio-check"><input type="checkbox" id="studio-hide">Geldbeträge verbergen</label>
+  <p class="field-help">Deine Auswahl verwendet alle Wetten im Zeitraum, unabhängig von den Filtern der Übersicht.</p>
+  <p id="studio-error" class="negative" role="alert"></p><button class="btn primary" id="studio-export" data-studio-action="export"><span data-icon="download"></span>PNG speichern</button>
+ </section><section class="studio-preview-wrap"><div class="studio-preview-toolbar"><span id="studio-size" data-user-text>1080 × 1080</span><div class="segmented" role="group" aria-label="Vorschaugröße"><button data-studio-action="fit" aria-pressed="true">Einpassen</button><button data-studio-action="actual" aria-pressed="false">100 %</button></div></div><div class="studio-preview" id="studio-preview"><canvas id="studio-canvas" width="1080" height="1080" role="img" aria-label="Vorschau der Ergebnisgrafik"></canvas></div><p class="field-help studio-export-note">AURUM ist fester Bestandteil jeder Grafik. Vor dem Teilen die exportierte PNG prüfen.</p></section>
+ </div>
+</dialog>

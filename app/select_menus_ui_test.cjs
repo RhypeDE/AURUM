@@ -1,0 +1,31 @@
+const assert=require('node:assert/strict');
+const {boot,until,delay,legacy}=require('./ui_test.cjs');
+const Core=require('./ui/core.js');
+async function main(){
+ const disk={data:JSON.stringify({app:'AURUM',version:5,currency:'EUR',accent:'blue',language:'de',bets:[legacy]}),revision:'1'};
+ const app=boot(disk),control=id=>'#'+id+'-control';await until(()=>app.$('#global-stats').children.length===5&&app.$('#filter-status-control'));
+ assert.equal(app.$('#bet-status-control'),null,'Hidden result model keeps its segmented UI');
+ const ids=Array.from(app.d.querySelectorAll('[id]'),n=>n.id);assert.equal(ids.length,new Set(ids).size,'No duplicate ids after labels are enhanced');
+ assert.equal(app.$(control('filter-status')).getAttribute('role'),'combobox');assert.equal(app.$('#filter-status').getAttribute('aria-hidden'),'true');
+ const key=(id,name)=>app.$(control(id)).dispatchEvent(new app.w.KeyboardEvent('keydown',{key:name,bubbles:true,cancelable:true}));
+ app.click(control('filter-status'));assert.equal(app.$(control('filter-status')).getAttribute('aria-expanded'),'true');assert.equal(app.d.activeElement,app.$(control('filter-status')));assert.equal(app.d.querySelectorAll('.select-option').length,5);
+ const state={input:0,change:0};for(const type of ['input','change'])app.$('#filter-status').addEventListener(type,()=>state[type]++);
+ key('filter-status','ArrowDown');assert.equal(app.$('#filter-status').value,'all','Highlighting is not a selection');assert.equal(app.writes(),0);
+ key('filter-status','Enter');assert.equal(app.$('#filter-status').value,'pending');assert.deepEqual(state,{input:1,change:1});assert.equal(app.$(control('filter-status')).getAttribute('aria-expanded'),'false');assert.equal(app.$('.select-menu'),null);
+ app.click(control('filter-status'));key('filter-status','End');const escape=new app.w.KeyboardEvent('keydown',{key:'Escape',bubbles:true,cancelable:true});app.$(control('filter-status')).dispatchEvent(escape);assert.equal(escape.defaultPrevented,true);assert.equal(app.$('#filter-status').value,'pending');assert.deepEqual(state,{input:1,change:1});
+ app.click(control('filter-sport'));key('filter-sport','b');assert.match(app.d.getElementById(app.$(control('filter-sport')).getAttribute('aria-activedescendant')).textContent,/Basketball/);key('filter-sport','Enter');assert.equal(app.$('#filter-sport').value,'Basketball');
+ app.click('[data-action="reset-filters"]');await delay(5);assert.equal(app.$('#filter-sport').value,'all');assert.equal(app.$(control('filter-sport')).textContent,'Alle Sportarten');
+ app.click('.tracker-actions [data-action="add"]');app.fill('#bet-event','Entwurf - bleibt');app.fill('#bet-pick','Hertha BSC');
+ app.click(control('bet-sport'));assert.match(app.$('.select-menu').textContent,/Basketball/);key('bet-sport','End');key('bet-sport','Enter');await delay(5);assert.equal(app.$('#bet-sport').value,'Sonstiges');assert.equal(app.$('#bet-event').value,'Entwurf - bleibt');assert.equal(app.$('#bet-pick').value,'Hertha BSC');
+ app.change('#bet-sport','Basketball');await delay(5);assert.equal(app.$(control('bet-sport')).textContent,'Basketball');assert.equal(app.$('#bet-market').value,'Sieger');
+ app.click('[data-event-kind=player]');app.click(control('bet-market'));assert.match(app.$('.select-menu').textContent,/PAR/);Array.from(app.d.querySelectorAll('.select-option')).find(n=>n.textContent.trim()==='PAR').click();await delay(5);assert.equal(app.$('#bet-market').value,'PRA');assert.equal(app.$(control('bet-market')).textContent,'PAR');
+ app.click(control('bet-sport'));app.$('#bet-event').focus();assert.equal(app.$('.select-menu'),null,'Moving focus out closes the menu');
+ app.click(control('bet-market'));app.$('#bet-market').disabled=true;await delay(5);assert.equal(app.$('.select-menu'),null);assert.equal(app.$(control('bet-market')).disabled,true);app.$('#bet-market').disabled=false;await delay(5);
+ app.click('#bet-editor [data-action="editor-close"]');app.click('#language-en');await until(()=>!app.d.body.classList.contains('is-saving'));await delay(5);assert.equal(app.$(control('filter-sport')).textContent,'All sports');
+ app.click('.tracker-actions [data-action="add"]');app.click('[data-bet-type="combo"]');await delay(5);assert.ok(app.d.querySelectorAll('[data-select-id^="leg-"]').length>=4,'Dynamic combo selectors enhanced');app.click('[data-action="leg-add"]');await delay(5);assert.equal(app.d.querySelectorAll('#combo-legs [data-select-id$="-sport"]').length,3,'Three dynamic combo sport controls');
+ app.click('#bet-editor [data-action="editor-close"]');app.click('[data-action="settings"]');app.click(control('settings-currency'));assert.equal(app.$('.select-menu').parentElement.id,'settings-dialog','Menu belongs to the active modal');key('settings-currency','Escape');assert.equal(app.$('#settings-dialog').open,true);
+ app.$('#settings-currency').focus();assert.equal(app.d.activeElement,app.$(control('settings-currency')),'Programmatic source focus is forwarded');
+ assert.deepEqual(app.saved().bets,[Core.validateBet(legacy)]);assert.equal(app.errors.length,0,app.errors.join('\n'));app.w.close();
+ console.log('PASS: custom selection/check/keyboard/typeahead/Escape, one native input+change, no browsing saves, programmatic reset/focus, sport/market draft semantics, dynamic combos, disabled controls, DE/EN, unique ids and modal ownership.');
+}
+main().catch(e=>{console.error(e);process.exit(1);});

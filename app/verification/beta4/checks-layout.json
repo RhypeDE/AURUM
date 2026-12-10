@@ -1,0 +1,31 @@
+{
+  "languages": [
+    "de",
+    "en"
+  ],
+  "templates": 3,
+  "formats": 2,
+  "periods": 3,
+  "totalPaints": 36,
+  "modalWidths": [
+    1380,
+    1024,
+    760,
+    375
+  ],
+  "pngValid": true,
+  "rangeLabelsLocalized": true,
+  "onlyLanguageWrites": true,
+  "errors": [],
+  "outputs": [
+    "de-story-calendar-month.png",
+    "de-story-calendar-week.png",
+    "de-story-curve-month.png",
+    "de-story-curve-week.png",
+    "de-story-summary-month.png",
+    "de-story-summary-week.png",
+    "de-square-calendar-month.png",
+    "de-square-curve-month.png",
+    "de-square-summary-month.png"
+  ]
+}

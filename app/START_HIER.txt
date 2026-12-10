@@ -1,0 +1,12 @@
+AURUM v0.1.0-beta.5 — Heim/Auswärts und Spielerwetten
+
+Alte App schließen, die neue AURUM.exe verwenden. Vorher JSON-Backup exportieren.
+Der vorhandene Datenordner wird weiterverwendet.
+
+Spielwette: Heim- und Auswärtsmannschaft getrennt eintragen.
+Spielerwette: einzelnes Namensfeld. Bei Kombis wählst du dies je Tipp.
+Auf Tippbildern bleibt der Bindestrich genau in der Mitte.
+README.de.md erklärt die Eingabe, bestehende Daten und Backups.
+RELEASE_NOTES.md enthält die Änderungen auf Englisch und Deutsch.
+
+Nichts wurde auf GitHub hochgeladen. Die echte Windows-Abnahme steht noch aus.

@@ -1,0 +1,168 @@
+/* Beta: readable layouts at Windows scaling, restrained motion, keyboard focus. */
+.skip-link { position: fixed; top: 10px; left: 16px; padding: 11px 16px; background: var(--accent); color: #14171c; border-radius: 9px; z-index: 200; transform: translateY(-160%); }
+.skip-link:focus { transform: none; }
+main:focus { outline: none; }
+button:focus-visible,a:focus-visible,summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+input[aria-invalid="true"] { border-color: var(--red); }
+dialog { max-height: calc(100dvh - 32px); overflow-y: auto; overscroll-behavior: contain; scrollbar-gutter: stable; }
+.modal-head,.entry-head { gap: 16px; }
+.modal-head > .icon-btn,.entry-head > .icon-btn { flex: 0 0 36px; width: 36px; height: 36px; }
+.modal-body { overflow-wrap: anywhere; }
+.modal-foot { flex-wrap: wrap; }
+.analysis-manage-dialog { max-width: 840px; }
+.analysis-manage-list { scrollbar-gutter: stable; }
+.analysis-manage-fields,.analysis-manage-layout > div { min-width: 0; }
+.bet-title { width: 100%; text-align: left; }
+.combo-leg-main,.leg-field,.entry-grid > div { min-width: 0; }
+.bet-day-header { gap: 12px; }
+.bet-day-title { min-width: 0; }
+.bet-day-group .bet-day-title { line-height: 1.55; }
+.result-badge { overflow-wrap: anywhere; }
+.stat { min-width: 0; }
+.stat-value { font-size: clamp(20px,2.4vw,32px); overflow-wrap: anywhere; }
+.stat-head { min-height: 22px; gap: 8px; line-height: 1.45; }
+.filter-controls select { text-overflow: ellipsis; }
+.active-filter-chips { display: flex; flex-wrap: wrap; align-items: center; gap: 7px; margin-top: 13px; }
+.active-filter-chips > #selected-day-chip:empty { display: none; }
+.active-filter-chips > #selected-day-chip { display: contents; }
+.filter-chip { display: inline-flex; align-items: center; gap: 9px; max-width: 100%; min-width: 0; min-height: 32px; padding: 5px 8px 5px 11px; border: 1px solid var(--line); border-radius: 9px; color: var(--accent); background: var(--accentSoft); font-size: 11px; font-weight: 550; line-height: 1.4; text-align: left; }
+.filter-chip-label { min-width: 0; max-width: 300px; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+.filter-chip-close { display: grid; place-items: center; flex: 0 0 18px; width: 18px; height: 18px; border-radius: 5px; background: #ffffff06; }
+.filter-chip-close svg { width: 11px; height: 11px; }
+.filter-chip:hover { border-color: var(--accent); background: var(--panel2); }
+.filter-chip:hover .filter-chip-close { background: var(--accentSoft); }
+.annual-head { flex-wrap: wrap; gap: 10px; }
+.annual-total { min-width: 0; overflow-wrap: anywhere; }
+.month-amount,.month-tiny,.day-profit,.month-stat-value { white-space: normal; overflow-wrap: anywhere; }
+.month-amount,.day-profit { line-height: 1.4; }
+.onboarding-dialog { width: min(760px,calc(100vw - 32px)); max-width: 760px; }
+.onboarding-dialog .modal-body { padding: 24px 28px; }
+.setup-progress { display: flex; padding: 0; margin: 0 0 24px; list-style: none; gap: 24px; }
+.setup-progress li { display: flex; align-items: center; gap: 8px; color: var(--muted); font-size: 11px; }
+.setup-progress li > span { width: 25px; height: 25px; border: 1px solid var(--line); border-radius: 50%; display: grid; place-items: center; flex-shrink: 0; }
+.setup-progress li[aria-current] { color: var(--accent); }.setup-progress li[aria-current] > span { background: var(--accentSoft); border-color: var(--accent); }
+.setup-intro { color: var(--muted); margin: 0 0 22px; font-size: 13px; }
+.setup-fields { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
+.setup-fields > div { min-width: 0; }
+.setup-accent { border: 0; padding: 0; margin: 22px 0; min-width: 0; }
+.setup-accent legend { font-size: 12px; font-weight: 600; margin-bottom: 12px; }
+.setup-local { display: flex; align-items: flex-start; gap: 10px; color: var(--muted); font-size: 11px; line-height: 1.75; margin: 20px 0 0; }
+.setup-local svg { width: 18px; height: 18px; color: var(--accent); flex-shrink: 0; }
+.setup-guide-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 12px; margin-top: 20px; }
+.setup-guide-grid article { border: 1px solid var(--line); background: #ffffff02; padding: 18px; border-radius: 12px; }
+.setup-guide-grid svg { width: 24px; height: 24px; color: var(--accent); margin-bottom: 18px; }
+.setup-guide-grid h4 { font-size: 13px; margin: 0 0 8px; }.setup-guide-grid p { font-size: 11px; color: var(--muted); margin: 0; line-height: 1.75; }
+.setup-footer { gap: 8px; }.setup-footer > :first-child { margin-right: auto; }
+#setup-error:empty { display: none; }
+#setup-guide-title { margin: 0; font-size: 19px; font-weight: 550; }
+#setup-guide-title:focus { outline: none; }
+@media (max-width: 760px) {
+  .bet-row { grid-template-columns: 36px minmax(0,1fr) minmax(92px,.75fr) 80px 102px; gap: 10px; padding: 16px 14px; }
+  .bet-row .sport-icon { width: 36px; height: 36px; }
+  .bet-row .bet-actions { gap: 2px; }.bet-row .bet-actions .icon-btn { width: 30px; height: 32px; }
+  .bet-title { font-size: 14px; }.bet-number { font-size: 14px; }
+  .combo-leg-row { grid-template-columns: 16px 24px minmax(0,1fr) minmax(80px,.65fr) 48px 98px; gap: 7px; }
+  .calendar-panel .month-stat-value { font-size: 21px; }
+  .analysis-card-actions { flex-wrap: wrap; }
+}
+@media (max-width: 570px) {
+  .topbar-inner { grid-template-columns: minmax(0,1fr) auto; padding: 12px; gap: 12px 8px; }
+  .top-actions { grid-template-columns: 74px 40px; width: 124px; gap: 10px; }
+  .top-actions .save-badge { display: none; }.navigation { grid-template-columns: repeat(3,96px); }.navigation a { width: 96px; }
+  .shell { padding: 22px 12px 0; }
+  .bet-row { grid-template-columns: 32px minmax(0,1fr) minmax(70px,auto) minmax(74px,auto); grid-template-areas: "sport main main actions" "pick pick odds stake" "status status profit profit"; }
+  .combo-leg-row { grid-template-columns: 24px minmax(0,1fr) 80px; gap: 10px; }
+  .calendar-tools { flex-wrap: wrap; }.calendar-tools > .btn { flex: 1; }
+  .calendar-panel .month-stat-value { font-size: 16px; }
+  .onboarding-dialog .modal-body { padding: 18px; }.setup-fields,.setup-guide-grid { grid-template-columns: 1fr; gap: 12px; }
+  .setup-progress { gap: 12px; }.setup-progress li { font-size: 10px; gap: 6px; }
+  .setup-guide-grid article { padding: 14px; }.setup-guide-grid svg { margin-bottom: 10px; }
+  .setup-footer > :first-child { margin-right: 0; }.setup-footer .btn { flex: 1 1 40%; white-space: normal; }
+  .analysis-manage-dialog .modal-foot .btn { flex: 1 1 40%; white-space: normal; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  dialog[open] { animation: aurum-dialog-in 180ms cubic-bezier(.22,1,.36,1); }
+  @keyframes aurum-dialog-in { from { opacity: 0; transform: translateY(7px) scale(.99); } to { opacity: 1; transform: none; } }
+}
+
+/* Combos choose a sport within each leg; date and ticket name share the first row. */
+.is-combo-editor .entry-date,.is-combo-editor .entry-match { grid-column: span 6; }
+#settings-currency-hint { margin-top: 9px; }
+@media (max-width: 570px) { .is-combo-editor .entry-date,.is-combo-editor .entry-match { grid-column: 1 / -1; } }
+
+/* The curve is a secondary action; it occupies no space in the bet list. */
+.tracker-actions { flex-wrap: wrap; }
+.tracker-secondary-actions { display: flex; align-items: center; gap: 9px; margin-left: auto; }
+.profit-chart-dialog { width: min(720px,calc(100vw - 32px)); max-width: 720px; }
+.profit-chart-dialog .profit-chart-panel { margin: 0; padding: 22px 24px 18px; border: 0; border-radius: inherit; background: transparent; }
+.profit-chart-dialog .profit-chart-head { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,auto) 36px; align-items: start; gap: 16px; }
+.profit-chart-dialog .profit-chart-head h2 { margin: 0; font-size: 19px; line-height: 1.4; font-weight: 550; letter-spacing: -.025em; }
+.profit-chart-dialog .profit-chart-head .icon-btn { width: 36px; height: 36px; }
+.profit-chart-dialog .profit-chart-end { min-width: 0; max-width: 290px; overflow-wrap: anywhere; }
+.profit-chart-dialog .profit-chart-end strong { font-size: 21px; }
+.profit-chart-dialog .profit-chart-stage { height: 220px; margin-top: 20px; }
+.profit-chart-dialog .profit-chart-tooltip { max-width: calc(100% - 16px); white-space: normal; overflow-wrap: anywhere; }
+body:has(#profit-chart-dialog[open]) { overflow: hidden; }
+@media (max-width: 570px) {
+  .profit-chart-dialog .profit-chart-panel { padding: 18px; }
+  .profit-chart-dialog .profit-chart-head { grid-template-columns: minmax(0,1fr) 36px; gap: 14px; }
+  .profit-chart-dialog .profit-chart-heading { grid-column: 1; grid-row: 1; }
+  .profit-chart-dialog .profit-chart-head .icon-btn { grid-column: 2; grid-row: 1; }
+  .profit-chart-dialog .profit-chart-end { grid-column: 1 / -1; grid-row: 2; max-width: none; text-align: left; }
+  .profit-chart-dialog .profit-chart-stage { height: 200px; margin-top: 14px; }
+}
+@media (max-width: 480px) {
+  .tracker-secondary-actions { width: 100%; }
+  .tracker-secondary-actions .btn { flex: 1; }
+}
+
+.profit-chart-dialog .profit-chart-hint { display: none; }
+.profit-chart-dialog .profit-chart-foot > :first-child { min-width: 0; }
+
+/* Independent chart period controls, scoped to the compact window. */
+.profit-range-controls { display: flex; align-items: flex-end; gap: 12px; margin-top: 20px; }
+.profit-range-controls label { font-size: 11px; margin-bottom: 6px; }
+.profit-range-controls input,.profit-range-controls select { font-size: 12px; padding: 9px 10px; min-height: 39px; }
+.profit-range-scope { flex: 1 1 170px; min-width: 150px; }
+.profit-range-extra { flex: 1 1 150px; min-width: 0; }
+.profit-range-dates { display: flex; flex: 2 1 285px; gap: 10px; min-width: 0; }
+.profit-range-dates > div { flex: 1; min-width: 0; }
+.profit-range-reset { flex: 0 0 36px; width: 36px; height: 39px; border: 1px solid var(--line); }
+.profit-chart-range-error { position: absolute; inset: 0; display: grid; place-items: center; padding: 24px; color: var(--red); text-align: center; font-size: 12px; line-height: 1.65; }
+@media (max-width: 570px) {
+  .profit-range-controls { display: grid; grid-template-columns: minmax(0,1fr) 36px; gap: 12px; }
+  .profit-range-scope { grid-column: 1; grid-row: 1; min-width: 0; }
+  .profit-range-reset { grid-column: 2; grid-row: 1; }
+  .profit-range-extra,.profit-range-dates { grid-column: 1 / -1; grid-row: 2; }
+}
+
+/* Personal settings stay compact and use the journal accent. */
+.stake-favorites-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:14px 0}
+.stake-favorite-row{display:flex;align-items:center;gap:4px;padding:5px;border:1px solid var(--line);border-radius:11px;background:rgba(255,255,255,.025);min-width:0}
+.stake-favorite-row input{min-width:0;width:100%;padding:8px;border:0;background:transparent;font-variant-numeric:tabular-nums}
+.stake-favorite-row .icon-btn{width:28px;height:30px;flex-shrink:0;border:0;background:transparent}
+.stake-favorite-currency{flex-shrink:0;white-space:nowrap;font-size:10px;color:var(--muted);margin-right:2px}
+.about-identity{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin:15px 0}.about-identity strong{letter-spacing:.16em}.about-identity span{color:var(--muted);font-size:12px}
+.about-meta{display:grid;gap:10px;margin:16px 0}.about-meta>div{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}.about-meta dt{color:var(--muted)}.about-meta dd{margin:0}.about-meta code{font-size:12px}
+.about-changelog{border:1px solid var(--line);border-radius:12px;padding:12px 14px}.about-changelog summary{cursor:pointer;color:var(--accent);font-weight:600}.about-changelog ul{padding-left:18px;color:var(--muted);font-size:12px;line-height:1.9;margin-bottom:0}
+.analysis-card p{overflow-wrap:anywhere;white-space:pre-line}.analysis-manage-fields textarea{resize:vertical;min-height:84px;max-height:180px}
+@media(max-width:600px){.stake-favorites-list{grid-template-columns:minmax(0,1fr)}}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+/* Settings retain one accent row; wheel motion is driven by ThemeCarousel. */
+.settings-section-heading{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-bottom:8px}.settings-section-heading h3{margin:0}
+.theme-carousel-controls{display:flex;gap:4px}.theme-carousel-controls .icon-btn{width:28px;height:28px;border:1px solid var(--line);border-radius:8px;background:#ffffff03;padding:6px}.theme-carousel-controls svg{width:14px;height:14px}
+.theme-carousel{position:relative;min-width:0;margin-top:14px}
+#theme-palette.theme-palette{display:grid;grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:calc((100% - 32px)/5);gap:8px;overflow-x:auto;overflow-y:hidden;scroll-behavior:auto;scrollbar-width:none;overscroll-behavior-x:contain;padding:3px 0 5px;margin:0;min-width:0;scroll-padding-inline:1px}
+#theme-palette::-webkit-scrollbar{display:none}
+#theme-palette .theme-choice{min-width:0;width:100%;margin:0;box-shadow:none;transition:background .2s,border-color .2s,transform .2s}
+#theme-palette .theme-choice:focus-visible{outline-offset:-3px}
+#theme-palette[data-edge="start"]{mask-image:linear-gradient(to right,#000 0,#000 calc(100% - 8px),transparent 100%)}
+#theme-palette[data-edge="end"]{mask-image:linear-gradient(to right,transparent 0,#000 8px,#000 100%)}
+#theme-palette[data-edge="middle"]{mask-image:linear-gradient(to right,transparent 0,#000 8px,#000 calc(100% - 8px),transparent 100%)}
+#theme-carousel-hint{margin-bottom:0;font-size:10px}
+.stake-favorites-summary{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}.stake-favorites-summary>span{padding:6px 9px;border:1px solid var(--line);background:#ffffff03;border-radius:8px;font-size:11px;line-height:1.3;font-variant-numeric:tabular-nums}.stake-favorites-summary .favorites-none{padding:0;border:0;background:none;color:var(--muted)}
+.favorites-edit{display:flex;align-items:center;gap:7px;flex-shrink:0}.favorites-edit svg{width:13px;height:13px;transition:transform .2s}.favorites-edit[aria-expanded="true"] svg{transform:rotate(180deg)}
+#stake-favorites-editor{padding-top:4px}#stake-favorites-editor .stake-favorites-list{margin-top:12px}
+.tracker-heading #page-title{font-size:clamp(26px,3.8vw,38px);text-wrap:balance}
+@media(max-width:480px){#theme-palette.theme-palette{grid-auto-columns:calc((100% - 16px)/3)}.settings-section-heading{gap:8px}.settings-section-heading h3{font-size:13px}.favorites-edit{padding:7px 9px}}
+@media(prefers-reduced-motion:reduce){.favorites-edit svg,#theme-palette .theme-choice{transition:none}}

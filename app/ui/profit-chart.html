@@ -1,0 +1,25 @@
+<dialog id="profit-chart-dialog" class="profit-chart-dialog" aria-labelledby="profit-chart-title">
+<section class="profit-chart-panel" id="profit-chart">
+  <header class="profit-chart-head">
+    <div class="profit-chart-heading"><h2 id="profit-chart-title">Profitverlauf</h2><p id="profit-chart-period">Alle Monate</p></div>
+    <div class="profit-chart-end"><span>Im Zeitraum</span><strong id="profit-chart-total" class="num">0</strong></div>
+    <button class="icon-btn" type="button" data-action="profit-close" aria-label="Profitverlauf schließen" title="Profitverlauf schließen"><span data-icon="close"></span></button>
+  </header>
+  <div class="profit-chart-content">
+  <div class="profit-range-controls" role="group" aria-label="Zeitraum des Profitverlaufs">
+    <div class="profit-range-scope"><label for="profit-filter-scope">Zeitraum</label><select id="profit-filter-scope" aria-describedby="profit-filter-error"><option value="all">Gesamter Zeitraum</option><option value="7d">Letzte 7 Tage</option><option value="30d">Letzte 30 Tage</option><option value="month">Monat wählen</option><option value="year">Jahr wählen</option><option value="custom">Eigener Zeitraum</option></select></div>
+    <div class="profit-range-extra hidden" id="profit-range-month"><label for="profit-filter-month">Monat</label><input id="profit-filter-month" type="month" min="1900-01" max="2200-12" aria-describedby="profit-filter-error"></div>
+    <div class="profit-range-extra hidden" id="profit-range-year"><label for="profit-filter-year">Jahr</label><input id="profit-filter-year" type="number" min="1900" max="2200" step="1" inputmode="numeric" aria-describedby="profit-filter-error"></div>
+    <div class="profit-range-dates hidden" id="profit-range-custom"><div><label for="profit-filter-from">Von</label><input id="profit-filter-from" type="date" min="1900-01-01" max="2200-12-31" aria-describedby="profit-filter-error"></div><div><label for="profit-filter-to">Bis</label><input id="profit-filter-to" type="date" min="1900-01-01" max="2200-12-31" aria-describedby="profit-filter-error"></div></div>
+    <button class="icon-btn profit-range-reset hidden" type="button" data-action="profit-reset" title="Zeitraum zurücksetzen" aria-label="Zeitraum zurücksetzen"><span data-icon="reload"></span></button>
+  </div>
+  <div class="profit-chart-stage">
+    <div id="profit-filter-error" class="profit-chart-range-error hidden" role="alert"></div>
+    <svg id="profit-chart-svg" role="slider" tabindex="0" aria-label="Profitverlauf nach Tagen. Mit den Pfeiltasten erkunden." aria-orientation="horizontal" aria-valuemin="0" aria-valuemax="0" aria-valuenow="0" aria-describedby="profit-chart-note"></svg>
+    <div class="profit-chart-empty hidden" id="profit-chart-empty"><span data-icon="activity"></span><strong>Noch kein Profitverlauf</strong><span>Für diese Auswahl gibt es noch keine abgerechneten Wetten.</span></div>
+    <div class="profit-chart-tooltip hidden" id="profit-chart-tooltip" aria-hidden="true"><div id="profit-chart-tooltip-date"></div><strong class="num" id="profit-chart-tooltip-total"></strong><span id="profit-chart-tooltip-day"></span></div>
+  </div>
+  <div class="profit-chart-foot"><span id="profit-chart-note"></span><span class="profit-chart-hint">Maus, Touch oder ← →</span></div>
+</div>
+</section>
+</dialog>

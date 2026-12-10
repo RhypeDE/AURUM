@@ -1,0 +1,20 @@
+/* Row actions: Edit, Delete, Share. */
+.bet-row .bet-actions .tip-export{color:var(--accent);border-color:color-mix(in srgb,var(--accent) 25%,transparent);background:var(--accentSoft)}
+.bet-row .bet-actions .tip-export:hover{border-color:var(--accent);background:var(--accentSoft);transform:translateY(-1px)}
+.bet-row .bet-actions .tip-export[aria-busy="true"]{opacity:.5}
+@media(prefers-reduced-motion:reduce){.bet-row .bet-actions .tip-export:hover{transform:none}}
+
+.export-font-license pre{white-space:pre-wrap;overflow-wrap:anywhere;max-height:240px;overflow:auto;font:11px/1.65 ui-monospace,Consolas,monospace;color:var(--muted);padding:12px 0}
+
+/* Participant entry shares the same middle axis as the exported separator. */
+.entry-event-kind{grid-column:1/-1}.entry-event-kind .event-kind-options{width:min(360px,100%)}
+.entry-teams,.leg-teams{display:grid;grid-template-columns:minmax(0,1fr)24px minmax(0,1fr);align-items:end;gap:12px;grid-column:1/-1}
+.entry-teams>div,.leg-teams>div{min-width:0}.teams-dash{display:grid;place-items:center;height:40px;color:var(--accent);font-size:19px;font-weight:650}
+.leg-kind{grid-column:span 9}.leg-kind .segmented{max-width:360px}.leg-teams label{font-size:10px}.leg-teams input{min-height:40px}
+.event-kind-options button[aria-pressed=true],[data-leg-kind][aria-pressed=true]{color:var(--accent);background:var(--accentSoft)}
+@media(max-width:570px){.entry-teams,.leg-teams{gap:8px;grid-template-columns:minmax(0,1fr)18px minmax(0,1fr)}.entry-event-kind .event-kind-options{width:100%}.leg-kind{grid-column:span 9}.leg-kind .segmented button{padding-left:6px;padding-right:6px;font-size:10px}}
+
+.leg-grid>.leg-sport{grid-area:auto;grid-column:span 4;color:inherit}.leg-grid>.leg-kind{grid-column:span 8}
+.leg-editor.is-straight .leg-grid>.leg-market,.leg-editor.is-straight .leg-grid>.leg-choice,.leg-editor.is-straight .leg-grid>.leg-odds,.leg-editor.is-straight .leg-grid>.leg-status{grid-column:span 3}
+.leg-editor.is-player .leg-grid>.leg-line,.leg-editor.is-player .leg-grid>.leg-odds,.leg-editor.is-player .leg-grid>.leg-status{grid-column:span 4}
+@media(max-width:570px){.leg-grid>.leg-kind{grid-column:1/-1}.leg-grid>.leg-sport{grid-column:1/-1}.leg-editor.is-straight .leg-grid>.leg-market,.leg-editor.is-straight .leg-grid>.leg-choice,.leg-editor.is-straight .leg-grid>.leg-odds,.leg-editor.is-straight .leg-grid>.leg-status{grid-column:span 6}.leg-editor.is-player .leg-grid>.leg-line,.leg-editor.is-player .leg-grid>.leg-odds,.leg-editor.is-player .leg-grid>.leg-status{grid-column:span 6}}

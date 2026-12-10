@@ -1,0 +1,18 @@
+{
+  "singleStatuses": 4,
+  "combo": true,
+  "manualProfit": true,
+  "noDuplicate": true,
+  "actionOrder": true,
+  "pngValid": true,
+  "noJournalWrites": true,
+  "demoLabels": true,
+  "english": true,
+  "widths": [
+    1380,
+    1024,
+    760,
+    390
+  ],
+  "errors": []
+}

@@ -1,0 +1,167 @@
+[
+  {
+    "suite": "analysis_geometry_ui_test.cjs",
+    "passed": true,
+    "details": "PASS: native host height survives clipped-renderer resize, height-only window changes, stable layout, settings and journal preservation."
+  },
+  {
+    "suite": "analysis_loading_ui_test.cjs",
+    "passed": true,
+    "details": "PASS: controller creation does not hide loading UI; native success/error, 30s navigation timeout, retry, late events and tab cancellation preserve the journal."
+  },
+  {
+    "suite": "analysis_manager_ui_test.cjs",
+    "passed": true,
+    "details": "PASS: personal sites add/rename/edit/remove/reorder/reset, ACK/failure/cancel, restart, literal custom names, isolated tab invalidation and no journal writes."
+  },
+  {
+    "suite": "analysis_tabs_ui_test.cjs",
+    "passed": true,
+    "details": "PASS: six retained tabs, Backed By Stats URL/translation, per-site URL/history, background errors, close/reopen/last close, keyboard navigation, dialogs and journal isolation."
+  },
+  {
+    "suite": "analysis_ui_test.cjs",
+    "passed": true,
+    "details": "PASS: five exact default shortcuts in requested order, internal browser commands, DPI layout, safe URL display, settings visibility, provider fallback, cancellation, preserved drafts and zero journal writes."
+  },
+  {
+    "suite": "bridge_test.cjs",
+    "passed": true,
+    "details": "PASS: asynchronous native opening, request correlation, failure propagation, token closure and journal revision isolation."
+  },
+  {
+    "suite": "combo_quote_test.cjs",
+    "passed": true,
+    "details": "PASS: exact two-decimal rounding once, half-up and double-round boundary, persisted rule, void/lost/manual handling and historical profits preserved."
+  },
+  {
+    "suite": "combo_quote_ui_test.cjs",
+    "passed": true,
+    "details": "PASS: quote-only reproduction fixed, partial/invalid fields, live changes/add/remove/void, manual/auto, DE/EN, save ACK/failure/restart, edit dialog and old profit preservation."
+  },
+  {
+    "suite": "combo_ui_test.cjs",
+    "passed": true,
+    "details": "PASS: combo form, add/remove, mixed sports, native ACK/failure, expansion, leg settlement/undo, editor synchronization, manual quote, cashout, duplication, search, restart, all-void refund and early loss."
+  },
+  {
+    "suite": "core_test.cjs",
+    "passed": true,
+    "details": "PASS: combo accounting, single-stake statistics, void/refund, one-round quote precision, manual quotes, cashout, validation, CSV and schema migration."
+  },
+  {
+    "suite": "currency_ui_test.cjs",
+    "passed": true,
+    "details": "PASS: all ten currencies, ACK/failure/restart, unchanged cents/results, legacy EUR, labels/presets/zero days/chart axis and note, DE/EN, editor draft, JSON/CSV/PNG/PDF, import currency boundaries and demo isolation."
+  },
+  {
+    "suite": "editor_ui_test.cjs",
+    "passed": true,
+    "details": "PASS: edit modal scroll/focus, save ACK/failure/Escape, retained filters/page limit/notes, date-sport order, exact sport choices, NBA compatibility and inline new-bet creation."
+  },
+  {
+    "suite": "examples_ui_test.cjs",
+    "passed": true,
+    "details": "PASS: Tatum/Hertha examples in both languages and both bet forms, without adding real bets."
+  },
+  {
+    "suite": "filter_ui_test.cjs",
+    "passed": true,
+    "details": "PASS: shared filtered statistics, intersections, combos, empty/pagination, settle/undo, PAR, motion; active chips independently remove search/sport/status/date/day, focus, invalid ranges, literal DE/EN search, escaping, no filter writes and independent chart."
+  },
+  {
+    "suite": "header_ui_test.cjs",
+    "passed": true,
+    "details": "PASS: fixed header/nav/control/status sizing is unchanged by DE/EN cycles and save/demo/error text; jsdom does not measure rendered positions."
+  },
+  {
+    "suite": "onboarding_ui_test.cjs",
+    "passed": true,
+    "details": "PASS: first-run setup DE/EN, tracker primary/rightmost vs secondary new bet, step-back classes, validation/cancel/ACK/failure/retry, restart, removed settings introduction, old/corrupt journals and demo isolation."
+  },
+  {
+    "suite": "pick_ui_test.cjs",
+    "passed": true,
+    "details": "PASS: required concrete picks, winner/draw, signed handicap, matching single/combo display, backfilling legacy picks, CSV and restart with compatible schema migration."
+  },
+  {
+    "suite": "preferences_ui_test.cjs",
+    "passed": true,
+    "details": "PASS: closed chart dialog/toggle, header order/flags, DE↔EN draft and enum preservation, all 14 persisted themes, failed preference writes, restart, English CSV/calendar labels and help."
+  },
+  {
+    "suite": "profit_core_test.cjs",
+    "passed": true,
+    "details": "PASS: inclusive date ranges, year/DST/leap boundaries, invalid dates, exact cumulative cents, cashout, once-per-combo counting and pending/void exclusion."
+  },
+  {
+    "suite": "profit_dialog_ui_test.cjs",
+    "passed": true,
+    "details": "PASS: no inline chart, adjacent buttons, modal default/open/X/Escape/late-close, independent filters and empty states, tooltip cleanup, exact scroll/focus return, draft preservation, DE/EN, restart and no chart writes."
+  },
+  {
+    "suite": "profit_range_ui_test.cjs",
+    "passed": true,
+    "details": "PASS: independent chart vs list/calendar/search/sport/status; all/7/30/month/year/custom, leap/inclusive bounds/errors/empty ranges, reset/reopen/language, settlement updates and no filter writes."
+  },
+  {
+    "suite": "profit_ui_test.cjs",
+    "passed": true,
+    "details": "PASS: independent chart and tracker date filters, sign-dependent tile in blue/gold, separate chart/table totals, pointer/touch/keyboard inspection, empty/pending states, invalid ranges, calendar-day transitions and no data writes."
+  },
+  {
+    "suite": "select_menus_preparation_ui_test.cjs",
+    "passed": true,
+    "details": "PASS: idle preparation stays detached, first open reuses rows, cache invalidates for labels/disabled options/locale, selection stays current, disabled menus do not loop and preparation never saves."
+  },
+  {
+    "suite": "select_menus_ui_test.cjs",
+    "passed": true,
+    "details": "PASS: custom selection/check/keyboard/typeahead/Escape, one native input+change, no browsing saves, programmatic reset/focus, sport/market draft semantics, dynamic combos, disabled controls, DE/EN, unique ids and modal ownership."
+  },
+  {
+    "suite": "settings_ui_test.cjs",
+    "passed": true,
+    "details": "PASS: accent wheel inertia/reversal/edges/zoom/horizontal/keyboard/reduced motion without saves, Gold-first open, compact favourites cancel/save, removed setup and DE/EN tracker heading."
+  },
+  {
+    "suite": "sport_change_ui_test.cjs",
+    "passed": true,
+    "details": "PASS: new/edit single and combo sport switches preserve compatible picks, under/over and lines; incompatible markets reset pick data; save/reopen, raw NBA selections and cancel remain safe."
+  },
+  {
+    "suite": "stake_favorites_ui_test.cjs",
+    "passed": true,
+    "details": "PASS: personal stake row, cents/order/empty/12 cap, save ACK/failure/cancel, DE/EN/currency, unchanged drafts/bets, backup/restart/demo isolation and About version/changelog."
+  },
+  {
+    "suite": "studio_core_test.cjs",
+    "passed": true,
+    "details": "PASS: DE/EN week dates, cross-year/leap bounds, exact Core financial parity, immutable records, all 18 layouts, fixed branding and money hiding with W/L/P colors."
+  },
+  {
+    "suite": "studio_ui_test.cjs",
+    "passed": true,
+    "details": "PASS: Studio integration only, independent overview filters, no writes, fixed branding UI, locale, zoom and export/error flow."
+  },
+  {
+    "suite": "tab_motion_test.cjs",
+    "passed": true,
+    "details": "PASS: pointer threshold/capture, live reordering without oscillation, FLIP/snap frames, reverse/cancel/blur/lost capture, click suppression, edge scroll and reduced motion."
+  },
+  {
+    "suite": "tracker_motion_ui_test.cjs",
+    "passed": true,
+    "details": "PASS: current-to-target numeric frames, rapid intermediate retarget, up/down/zero/sign-crossing/exact final values, unchanged-target continuity, initial/reduced-motion direct display, 3-character search and no saves."
+  },
+  {
+    "suite": "ui_chrome_test.cjs",
+    "passed": true,
+    "details": "PASS: calendar Gewinntage ratio, local date/month/year picker and invalid/leap typed dates, search clear, translated tooltips, explicit-only clipboard copy/paste, year steppers and no unintended journal saves."
+  },
+  {
+    "suite": "ui_test.cjs",
+    "passed": true,
+    "details": "PASS: native loading/saving without browser storage, write acknowledgement, rejected writes, W/L undo, inline NBA entry, cashout, native JSON/CSV export/cancel, demo isolation, restart/update, recovery, HTML migration, pick markers, settled-row protection and editor correction."
+  }
+]

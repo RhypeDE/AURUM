@@ -1,0 +1,23 @@
+{
+  "version": "v0.1.0-beta.5",
+  "date": "2026-12-10",
+  "jsSuites": 38,
+  "allPassed": true,
+  "nativeTestsIncludingAllPlayerMarketRoundTrips": true,
+  "windowsVet": true,
+  "windowsX64GuiBuild": true,
+  "embeddedUiExact": true,
+  "nativeWindowsAcceptance": "pending",
+  "dataPathChanged": false,
+  "journalVersion": 5,
+  "productionNativeCodeChanged": false,
+  "changedUIFiles": [
+    "ui/i18n.js",
+    "ui/core.js",
+    "ui/entry-form.html",
+    "ui/en.json",
+    "ui/app.js"
+  ],
+  "newNetworkAPIs": false,
+  "githubPublished": false
+}

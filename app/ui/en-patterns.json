@@ -1,0 +1,238 @@
+[
+  [
+    "^(\\d+) Wetten in dieser Datei\\. (\\d+) IDs sind bereits vorhanden\\.$",
+    "$1 bets in this file. $2 IDs already exist."
+  ],
+  [
+    "^Startwert, (.*), kumulierter Profit (.*)$",
+    "Starting balance, $1, cumulative profit $2"
+  ],
+  [
+    "^(\\d+)S$",
+    "$1V"
+  ],
+  [
+    "^Profit / Verlust ausstehend$",
+    "Profit / Loss pending"
+  ],
+  [
+    "^(.*): Gewonnen$",
+    "$1: Won"
+  ],
+  [
+    "^(.*): Verloren$",
+    "$1: Lost"
+  ],
+  [
+    "^(.*): Ausstehend$",
+    "$1: Pending"
+  ],
+  [
+    "^(.*): Storniert$",
+    "$1: Void"
+  ],
+  [
+    "^(.*): keine Wetten$",
+    "$1: no bets"
+  ],
+  [
+    "^(.*), (\\d+) Wetten$",
+    "$1, $2 bets"
+  ],
+  [
+    "^(\\d+) offen$",
+    "$1 pending"
+  ],
+  [
+    "^(\\d+) storniert$",
+    "$1 void"
+  ],
+  [
+    "^(\\d+) entschieden(?:e Tage)?$",
+    "$1 settled"
+  ],
+  [
+    "^/ (\\d+) entschiedene Tage$",
+    "/ $1 settled days"
+  ],
+  [
+    "^(\\d+) Tipps$",
+    "$1 legs"
+  ],
+  [
+    "^Kombi · (\\d+)/(\\d+) entschieden(.*)$",
+    "Accumulator · $1/$2 settled$3"
+  ],
+  [
+    "^Weitere Wetten laden \\((.*)\\)$",
+    "Load more bets ($1)"
+  ],
+  [
+    "^(\\d+) Wetten angezeigt · (.*)$",
+    "$1 bets shown · $2"
+  ],
+  [
+    "^Tipp (\\d+)$",
+    "Leg $1"
+  ],
+  [
+    "^Tipp (\\d+) entfernen$",
+    "Remove leg $1"
+  ],
+  [
+    "^Ergebnis für (.*)$",
+    "Result for $1"
+  ],
+  [
+    "^(.*) als gewonnen markieren$",
+    "Mark $1 as won"
+  ],
+  [
+    "^(.*) als verloren markieren$",
+    "Mark $1 as lost"
+  ],
+  [
+    "^(.*) als Push markieren$",
+    "Mark $1 as void"
+  ],
+  [
+    "^(.*) bearbeiten$",
+    "Edit $1"
+  ],
+  [
+    "^(.*) im Browser öffnen$",
+    "Open $1 in browser"
+  ],
+  [
+    "^Ergebnis: Gewonnen$",
+    "Result: Won"
+  ],
+  [
+    "^Ergebnis: Verloren$",
+    "Result: Lost"
+  ],
+  [
+    "^Ergebnis: Ausstehend$",
+    "Result: Pending"
+  ],
+  [
+    "^Ergebnis: Storniert$",
+    "Result: Void"
+  ],
+  [
+    "^Quote (.*)$",
+    "Odds $1"
+  ],
+  [
+    "^Einsatz (.*)$",
+    "Stake $1"
+  ],
+  [
+    "^Wettauswahl: (.*)$",
+    "Selection: $1"
+  ],
+  [
+    "^Profit / Verlust (.*)$",
+    "Profit / Loss $1"
+  ],
+  [
+    "^Ergebnis gespeichert: Gewonnen\\.$",
+    "Result saved: Won."
+  ],
+  [
+    "^Ergebnis gespeichert: Verloren\\.$",
+    "Result saved: Lost."
+  ],
+  [
+    "^Ergebnis gespeichert: Storniert\\.$",
+    "Result saved: Void."
+  ],
+  [
+    "^Tipp entschieden: Gewonnen\\.$",
+    "Leg settled: Won."
+  ],
+  [
+    "^Tipp entschieden: Verloren\\.$",
+    "Leg settled: Lost."
+  ],
+  [
+    "^Tipp entschieden: Storniert\\.$",
+    "Leg settled: Void."
+  ],
+  [
+    "^(\\d+) Wetten als CSV gespeichert\\.$",
+    "$1 bets saved as CSV."
+  ],
+  [
+    "^(.*) als (PNG|PDF) gespeichert\\.$",
+    "$1 saved as $2."
+  ],
+  [
+    "^Jahresprofit (.*)$",
+    "Yearly profit $1"
+  ],
+  [
+    "^JAHRESÜBERSICHT (\\d+)$",
+    "YEAR OVERVIEW $1"
+  ],
+  [
+    "^Startwert · (.*)$",
+    "Starting balance · $1"
+  ],
+  [
+    "^Startwert, (.*)$",
+    "Starting balance, $1"
+  ],
+  [
+    "^Tagesprofit (.*) · (\\d+)W / (\\d+)L$",
+    "Daily profit $1 · $2W / $3L"
+  ],
+  [
+    "^Kumulierter Profit (.*)\\. Mit den Pfeiltasten Tage auswählen\\.$",
+    "Cumulative profit $1. Use the arrow keys to select days."
+  ],
+  [
+    "^(.*), kumulierter Profit (.*), Tagesprofit (.*)$",
+    "$1, cumulative profit $2, daily profit $3"
+  ],
+  [
+    "^(.*), kumulierter Profit (.*)$",
+    "$1, cumulative profit $2"
+  ],
+  [
+    "^Über (.*)$",
+    "Over $1"
+  ],
+  [
+    "^Unter (.*)$",
+    "Under $1"
+  ],
+  [
+    "^(.*) gewonnen, (.*) verloren, (.*) ausstehend$",
+    "$1 won, $2 lost, $3 pending"
+  ],
+  [
+    "^(\\d+)W · (\\d+)L · (\\d+)P · (\\d+)S$",
+    "$1W · $2L · $3P · $4V"
+  ],
+  [
+    "^(.*)\\n(.*)\\n\\nDiese Wette wird aus deiner Bilanz entfernt\\.$",
+    "$1\n$2\n\nThis bet will be removed from your record."
+  ],
+  [
+    "^(\\d+) Wetten im vorherigen Stand\\. Dein aktuelles Journal wird durch diesen Stand ersetzt\\.$",
+    "The previous version contains $1 bets. It will replace your current journal."
+  ],
+  [
+    "^(\\d+) Wetten in dieser Datei\\. (\\d+) IDs sind bereits vorhanden\\.\\n\\n(.*)Beim Zusammenführen bleiben bestehende Wetten unverändert\\. „Wiederherstellen“ ersetzt dein Journal\\. Der vorherige Stand bleibt lokal als Rettungskopie erhalten\\.$",
+    "$1 bets in this file. $2 IDs already exist.\n\n$3Merging keeps existing bets unchanged. Restore replaces your journal. A local recovery copy of the previous version is kept."
+  ],
+  [
+    "^Die Änderung konnte nicht gespeichert werden und wurde nicht übernommen\\. Deine bisherigen Wetten bleiben erhalten\\. (.*)$",
+    "The change could not be saved and was not applied. Your existing bets are safe. $1"
+  ],
+  [
+    "^Die lokalen Daten konnten nicht sicher geladen werden\\. Es wird nichts überschrieben\\. Öffne Einstellungen → „Vorigen Stand retten“ oder lies eine gültige JSON-Sicherung ein\\. (.*)$",
+    "Your local data could not be loaded safely. Nothing will be overwritten. Go to Settings → Recover previous version, or import a valid JSON backup. $1"
+  ]
+]
