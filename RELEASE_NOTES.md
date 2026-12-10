@@ -1,3 +1,57 @@
+# AURUM v0.1.0-beta.4
+
+AURUM Studio und zweisprachige Dokumentation / AURUM Studio and bilingual documentation
+
+<details>
+<summary>Deutsch</summary>
+
+**Neu**
+
+- AURUM Studio: Kalender, Profitkurve und Bilanz für Tag, Woche oder Monat als PNG exportieren.
+- Eigener Zeitraum unabhängig von den Filtern der Übersicht.
+- Beitragsformat 1080 × 1080 und überarbeitete Story-Layouts mit 1080 × 1920 Pixeln: große Kennzahlen, passende Kalenderfelder und kompakter Diagrammbereich.
+- Deutsche Wochenbereiche mit TT.MM.JJJJ. W grün, L rot, P gelb.
+- AURUM-Branding ist immer Bestandteil der Grafik; die Option zum Ausblenden entfällt. Geldbeträge können weiterhin verborgen werden.
+- Die Kurve endet am letzten erfassten Ergebnis im gewählten Zeitraum. Höchster und tiefster Stand ergänzen die Darstellung.
+- Vorschau einpassen oder in 100 % kontrollieren.
+- README auf Deutsch und Englisch mit Sprachwechsel oben. Neue Versionshinweise ebenfalls zweisprachig.
+
+**Update**
+
+Ein JSON-Backup exportieren, AURUM schließen und die neue EXE verwenden. Der normale Datenordner, das Journalformat und die Berechnungen bleiben gegenüber Beta 3 unverändert. Testlabor-Journale bleiben separat und werden nicht automatisch übernommen.
+
+**Prüfstand**
+
+Automatisierte Funktions-, Export-, Sprach- und Layoutprüfungen sowie Windows-x64-Build durchgeführt. Praktische Windows-/WebView2-Abnahme bleibt offen. Kein Setup; weiterhin eine unsignierte Beta.
+
+</details>
+
+<details>
+<summary>English</summary>
+
+**New**
+
+- AURUM Studio: export calendar, profit curve and record graphics for a day, week or month as PNG.
+- Independent date range, unaffected by overview filters.
+- Square posts at 1080 × 1080 and redesigned 1080 × 1920 story layouts with large metrics, properly sized calendar cells and a compact chart area.
+- Localized weekly ranges. Green W, red L and yellow P.
+- AURUM branding is included in every graphic; the hide-branding option is removed. Monetary amounts can still be hidden.
+- Curves end at the last recorded result in the selected period. Highest and lowest balance cards complete the graphic.
+- Fit the preview or inspect it at 100 %.
+- German and English README files with language links at the top. New release notes are bilingual too.
+
+**Update**
+
+Export a JSON backup, close AURUM and use the new executable. The normal data folder, journal format and accounting remain unchanged from Beta 3. Test-lab journals remain separate and are not adopted automatically.
+
+**Verification**
+
+Automated function, export, language and layout checks and a Windows x64 build have been completed. Practical Windows/WebView2 acceptance remains open. No installer; still an unsigned beta.
+
+</details>
+
+---
+
 # AURUM v0.1.0-beta.3
 
 **Dritte öffentliche Beta · Windows 10/11 · 64 Bit · Ohne Setup**
