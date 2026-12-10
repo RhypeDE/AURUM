@@ -1,67 +1,62 @@
-[English](README.en.md) | **Deutsch**
+<p align="center"><strong>English</strong> · <a href="README.de.md">Deutsch</a></p>
 
-# AURUM
+<p align="center"><img src="docs/assets/aurum-logo.svg" width="48" height="48" alt="AURUM logo"></p>
+<h1 align="center">AURUM</h1>
+<p align="center"><strong>Your private betting journal for Windows.</strong><br>Every bet. Every result.</p>
+<p align="center">Windows 10/11 · Local storage · Free &amp; open source</p>
+<p align="center"><a href="https://github.com/RhypeDE/AURUM/releases">Releases</a> · <a href="docs/GUIDE.en.md">User guide</a> · <a href="RELEASE_NOTES.md">What's new</a> · <a href="https://github.com/RhypeDE/AURUM/issues">Feedback</a></p>
 
-**Dein privates Wettjournal.**
-Jede Wette. Jedes Ergebnis.
+![AURUM overview with bet records, profit and filters](docs/assets/aurum-overview.png)
 
-Windows 10/11 · 64 Bit · Deutsch / English · Kostenlos · Open Source (MIT)
+<p align="center"><sub>Original AURUM interface · Built-in demo data</sub></p>
 
-**Version v0.1.0-beta.4** · [Versionshinweise](RELEASE_NOTES.md)
+## Track. Review. Share.
 
-AURUM ist ein lokales Wettjournal für Einzel- und Kombiwetten. Erfasse deine Tipps, behalte die Bilanz im Blick und sieh im Kalender, wie sich Tage, Monate und dein Jahr entwickelt haben.
+| Your bets | Your results | Your content |
+| :--- | :--- | :--- |
+| Log singles and accumulators. Settle, edit and filter your entries. | See your record, profit curve and calendar at a glance. | Turn results into square posts and stories with AURUM Studio. |
 
-## Neu: AURUM Studio
+## Get started
 
-Mit **Studio** unter den Kennzahlen gestaltest du eine teilbare Ergebnisgrafik:
+1. Open **[Releases](https://github.com/RhypeDE/AURUM/releases)** and choose a version.
+2. Download **AURUM.exe** and run it. No installer needed.
+3. Choose your language, currency and accent, then add your first bet.
 
-| Auswahl | Möglichkeiten |
-| :--- | :--- |
-| Vorlage | Kalender, Profitkurve oder Bilanz |
-| Zeitraum | Tag, Montag–Sonntag oder Monat; unabhängig von den Filtern der Übersicht |
-| Format | Beitrag 1080 × 1080 oder Story 1080 × 1920 |
-| Darstellung | Journal-Akzent, W grün / L rot / P gelb; Geldbeträge auf Wunsch ausgeblendet |
-| Export | Lokale PNG-Datei mit festem AURUM-Branding |
+Requires **Windows 10/11, 64-bit**, and **Microsoft Edge WebView2 Runtime**. The beta is unsigned.
 
-Die Story-Vorlagen haben eigene Layouts mit großen Kennzahlen, lesbaren Karten und einem begrenzten Diagrammbereich. Die Wochenansicht zeigt vollständige deutsche Datumsbereiche, z. B. **07.12.2026 – 13.12.2026**. Die Kurve endet am letzten erfassten Ergebnis im gewählten Zeitraum; der übrige Monat wird nicht künstlich verlängert. „Einpassen“ und „100 %“ helfen beim Prüfen der Vorschau.
+<details>
+<summary><strong>More features & screenshots</strong></summary>
 
-Die Bilanzvorlage zeigt zusätzlich die bereits vorhandene ROI-Berechnung: Nettoprofit im Verhältnis zum entschiedenen Einsatz. Ohne entschiedenen Einsatz steht dort ein Strich. Die Grafiken enthalten manuell erfasste Ergebnisse, keinen unabhängigen Leistungsnachweis und keine Prognose.
+- Research websites in tabs, including your own links and descriptions.
+- German and English, accent themes and personal stake favorites.
+- Calendar PNG/PDF, bet CSV and JSON backup/restore.
+- A separate demo to explore the app without changing your journal.
 
-## Funktionen
+**Calendar** — daily results, winning days and the year at a glance.
 
-- **Übersicht:** Wetten, W–L-Bilanz, Trefferquote, Nettoprofit und offene Wetten. Die Kennzahlen folgen deinen Wettfiltern.
-- **Einzel- und Kombiwetten:** Erfassen, bearbeiten, duplizieren und Ergebnisse eintragen. Kombis mit 2–20 Tipps und automatischer Gesamtquote.
-- **Kalender:** Tagesergebnisse, Monatsbilanz, Gewinntage und Jahresübersicht. Ein Klick öffnet die Wetten des Tages.
-- **Profitverlauf:** Interaktive Kurve mit eigenem Zeitraumfilter und Tageswerten beim Überfahren.
-- **Studio:** Eigene Ergebnisgrafiken als PNG erstellen.
-- **Personalisierung:** Deutsch/Englisch, Akzentfarben, Journalwährung und eigene Einsatzfavoriten.
-- **Analysen:** Eigene Webseiten mit Beschreibung, Tabs und anpassbarer Reihenfolge.
-- **Exporte und Sicherungen:** Kalender als PNG/PDF, CSV-Export sowie JSON-Backups und Wiederherstellung.
+![AURUM calendar with sample daily results](docs/assets/aurum-calendar.png)
 
-## Starten
+**Studio** — calendar, profit curve or record graphics as PNG; square or 9:16 story.
 
-1. Das vollständige Programmpaket unter **Releases** herunterladen und entpacken.
-2. **AURUM.exe** starten; ein Setup ist nicht erforderlich.
-3. Sprache, Akzent und Währung wählen und dein Journal beginnen.
+![AURUM Studio with a story-format result graphic](docs/assets/aurum-studio.png)
 
-Microsoft Edge WebView2 Runtime muss installiert sein. Ohne Journal erscheint die Ersteinrichtung. Die Demo in den Einstellungen verwendet getrennte Beispieldaten. Das Journal funktioniert offline; externe Analyseseiten benötigen Internet. Die Beta ist nicht digital signiert.
+Screenshots show the original app interface with fictional demo data, captured in a browser preview. They are not verified betting results.
 
-## Daten und Updates
+</details>
 
-Das normale Journal liegt getrennt von der EXE unter:
+<details>
+<summary><strong>Your data & updates</strong></summary>
+
+Your journal is stored locally, separately from the executable:
 
 ```text
 %LOCALAPPDATA%\AURUM . Wettjournal\Daten\journal.json
 ```
 
-Vor dem Austausch der EXE ein JSON-Backup exportieren und AURUM schließen. **Beta 4 verwendet denselben Datenordner und dasselbe Journalformat wie Beta 3.** Berechnungen, lokale Speicherung und native Analysesteuerung bleiben gegenüber Beta 3 unverändert. Studio-Vorschau und PNG-Export schreiben keine Wetten. Exporte aus dem Demo-Modus werden als Beispieldaten gekennzeichnet.
+No AURUM account or cloud sync. Journal entries work offline; research websites need internet. The local file is unencrypted. Automatic local backups and JSON export/restore are available.
 
-Bisherige Testlabor-Daten unter `%LOCALAPPDATA%\AURUM Testlabor` bleiben getrennt. Diese Fassung übernimmt sie nicht automatisch. Bei Bedarf dort eine JSON-Sicherung exportieren und bewusst in das normale Journal einlesen.
+Before updating, export a JSON backup, close AURUM and replace the executable. Beta 4 keeps the Beta 3 data folder and journal format. See the [user guide](docs/GUIDE.en.md) for currency, test-lab and update details.
 
-Die Datei ist lokal und nicht verschlüsselt. Automatische lokale Sicherungen sowie JSON-Export/-Import sind vorhanden. Es gibt keine Cloud-Synchronisierung und kein eigenes AURUM-Konto. Die Journalwährung bezeichnet die Beträge; ein Währungswechsel rechnet Zahlenwerte nicht um.
+</details>
 
-## Entwicklung und Lizenz
-
-Der vollständige Quellcode mit verwendeten Abhängigkeiten liegt im Quellcodepaket. Bau- und Prüfhinweise stehen in DEVELOPMENT.md und TESTBERICHT.txt. Der Windows-x64-Build und automatisierte Prüfungen ersetzen keine praktische Abnahme auf deinem Windows-/WebView2-System.
-
-AURUM-Code: MIT-Lizenz in LICENSE. Fremdkomponenten und lokale Anpassungen: Lizenzen und vendor im Quellcode. Externe Analyseseiten werden von unabhängigen Anbietern betrieben.
+[MIT license](LICENSE) · [Third-party notices](Lizenzen) · Full source included in `AURUM-Quellcode.zip`
