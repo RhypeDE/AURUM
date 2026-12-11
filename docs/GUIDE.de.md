@@ -35,6 +35,16 @@ Jeder Tipp einer Kombi hat seine eigene Spiel-/Spielerauswahl. Kompatible Tipps 
 
 Mit der Teilen-Aktion an einer Wette exportierst du einen einzelnen Tipp als PNG. Ausgewertete Wetten haben ein eigenes Ergebnisdesign mit Nettoprofit oder Nettoverlust. Der Export verändert dein Journal nicht und veröffentlicht nichts auf einem sozialen Konto.
 
+## Wettschein-Vorschau · Beta 6
+
+Ein Klick auf Spiel-, Spielername oder Kombititel in der Übersicht öffnet die
+teilbare Grafik. **PNG herunterladen** speichert genau dieses Bild. Offene und
+abgerechnete Wetten behalten ihre jeweiligen Designs. Der Stift öffnet die
+Bearbeitung, das Teilen-Symbol speichert direkt und der separate Tipps-Button
+klappt Kombis auf. Schließen per Button, Escape oder Hintergrundklick erhält
+Scrollposition und Fokus. Vorschau und Bildexport ändern keine Wettdaten.
+Das gespeicherte PNG kannst du selbst in deinem Kanal oder Feed hochladen.
+
 ## Funktionen
 
 - **Übersicht:** Wetten, W–L-Bilanz, Trefferquote, Nettoprofit und offene Wetten. Die Kennzahlen folgen deinen Wettfiltern.
@@ -77,7 +87,7 @@ Das normale Journal liegt getrennt von der EXE unter:
 %LOCALAPPDATA%\AURUM . Wettjournal\Daten\journal.json
 ```
 
-Vor dem Austausch der EXE ein JSON-Backup exportieren und AURUM schließen. **Beta 5 verwendet den bisherigen Datenordner und das Journalformat 5 mit optionalen Teilnehmerfeldern weiter.** Bestehende Einträge bleiben lesbar; uneindeutige alte Beschreibungen werden nicht blind aufgeteilt. Studio-Vorschau und PNG-Export schreiben keine Wetten. Exporte aus dem Demo-Modus werden als Beispieldaten gekennzeichnet.
+Vor dem Austausch der EXE ein JSON-Backup exportieren und AURUM schließen. **Beta 6 verwendet den bisherigen Datenordner und das Journalformat 5 weiter.** Bestehende Einträge bleiben lesbar; uneindeutige alte Beschreibungen werden nicht blind aufgeteilt. Studio-Vorschau und PNG-Export schreiben keine Wetten. Exporte aus dem Demo-Modus werden als Beispieldaten gekennzeichnet.
 
 Bisherige Testlabor-Daten unter `%LOCALAPPDATA%\AURUM Testlabor` bleiben getrennt. Diese Fassung übernimmt sie nicht automatisch. Bei Bedarf dort eine JSON-Sicherung exportieren und bewusst in das normale Journal einlesen.
 

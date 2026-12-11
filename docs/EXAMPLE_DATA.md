@@ -31,3 +31,22 @@ Die Spiele, Termine und Endstände stammen aus der Premier League im Dezember 20
 Die Quoten sind archivierte Bet365-Vorabquoten, keine Stake- oder aktuellen Quoten.
 Die Aufnahmen stammen aus einer isolierten Browservorschau der tatsächlichen
 Programmoberfläche. Es wurde kein privates Journal gelesen oder verändert.
+
+
+## Share-card examples / Beispiel-Wettscheine
+
+The new sharing section uses Chelsea – Aston Villa, 1 December 2024, from the
+same example journal: Chelsea to win at archived decimal odds 1.70, an
+illustrative EUR 40 stake and EUR 28 net profit after the historical 3–0 result.
+The pending card is an illustrative pre-settlement version of the same entry,
+not a live or currently available tip. Both cards are explicitly demo-marked
+and generated with the unchanged public Beta 5 PNG exporter. English and German
+variants use the same amounts and data. There is no new app capability or
+unreleased preview dialog shown in these images.
+
+Die neuen Tipp-/Ergebnisbilder verwenden Chelsea – Aston Villa vom 01.12.2024
+mit Tipp Chelsea, archivierter Quote 1,70 und beispielhaften 40 € Einsatz.
+Aus dem historischen 3:0 folgt ein beispielhafter Nettoprofit von 28 €.
+Der offene Schein zeigt denselben Eintrag vor der Abrechnung als Beispiel,
+keinen aktuellen Tipp. Die Bilder sind ausdrücklich als Demo gekennzeichnet
+und stammen aus dem unveränderten PNG-Export der öffentlichen Beta 5.

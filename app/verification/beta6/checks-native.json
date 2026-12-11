@@ -1,0 +1,16 @@
+{
+  "goTests": {
+    "passed": true,
+    "packages": [
+      "webview2/ownership",
+      "internal/analysis",
+      "internal/datahome",
+      "internal/storage"
+    ]
+  },
+  "windowsVet": true,
+  "windowsGuiCrossBuild": true,
+  "nativeWindowsExecution": false,
+  "publicReleaseCreated": false,
+  "websiteBuilt": false
+}

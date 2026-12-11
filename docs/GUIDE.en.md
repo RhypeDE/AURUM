@@ -35,6 +35,15 @@ Each accumulator leg has its own match/player setting. Compatible picks survive 
 
 Use the Share action in a bet row for a PNG of the individual pick. Settled bets use a distinct result layout with net profit or loss. The action exports the recorded data; it does not change the journal or post to a social account.
 
+## Bet slip preview · Beta 6
+
+Click a match, player or accumulator title in the tracker to preview its exact
+shareable card, then choose **Download PNG**. Pending and settled slips retain
+their separate designs. The pencil edits; the share icon saves directly; the
+separate tips button expands accumulators. Close with the button, Escape or the
+background to restore your scroll position and focus. Preview/export do not
+modify your bets. Save the PNG and upload it yourself to your channel or feed.
+
 ## Features
 
 - **Overview:** Bet count, W–L record, win rate, net profit and pending bets. Metrics follow your bet-list filters.
@@ -77,7 +86,7 @@ The normal journal is stored separately from the executable:
 %LOCALAPPDATA%\AURUM . Wettjournal\Daten\journal.json
 ```
 
-Export a JSON backup and close AURUM before replacing the executable. **Beta 5 retains the existing data folder and version-5 journal format, with optional participant fields.** Existing entries remain readable; ambiguous legacy descriptions are not blindly split. Studio previews and PNG exports do not write bets. Exports from demo mode are labeled as example data.
+Export a JSON backup and close AURUM before replacing the executable. **Beta 6 retains the existing data folder and version-5 journal format.** Existing entries remain readable; ambiguous legacy descriptions are not blindly split. Studio previews and PNG exports do not write bets. Exports from demo mode are labeled as example data.
 
 Previous test-lab data under `%LOCALAPPDATA%\AURUM Testlabor` remains separate. This build does not automatically adopt it. If needed, export a JSON backup there and deliberately import it into the normal journal.
 

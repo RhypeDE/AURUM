@@ -79,7 +79,7 @@ async function main(){
     await p.locator('.tracker-actions [data-action="add"]').click();await fits(p,`${width} ${language} inline editor`);
     await p.locator('[data-bet-type="combo"]').click();assert.equal(await p.locator('.entry-sport').isVisible(),false);assert.equal(await p.locator('.leg-editor [data-leg-field="sport"]').count(),2);const quoteFields=p.locator('.leg-editor [data-leg-field="odds"]');await quoteFields.nth(0).fill('1.15');await quoteFields.nth(1).fill('1.15');assert.equal(await p.locator('#bet-odds').inputValue(),language==='de'?'1,32':'1.32',`${width} ${language}: ${await p.locator('.leg-editor [data-leg-field="odds"]').evaluateAll(nodes=>nodes.map(n=>n.value).join('|'))}`);await fits(p,`${width} ${language} combo editor`);
     await p.locator('#bet-editor [data-action="editor-close"]').first().click();
-    await p.locator('.bet-title').first().click();await p.waitForSelector('#bet-edit-dialog[open]');await fits(p,`${width} ${language} edit dialog`);
+    await p.locator('.bet-actions [data-action="edit"]').first().click();await p.waitForSelector('#bet-edit-dialog[open]');await fits(p,`${width} ${language} edit dialog`);
     await p.keyboard.press('Escape');
     await p.locator('.top-actions [data-action="settings"]').click();await fits(p,`${width} ${language} settings`);
     for(const currency of ['USD','CHF','DKK','EUR']){await p.locator('#settings-currency').selectOption(currency);await p.waitForFunction(()=>!document.body.classList.contains('is-saving'));await fits(p,`${width} ${language} ${currency}`);}

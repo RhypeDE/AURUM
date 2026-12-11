@@ -1,80 +1,83 @@
-<p align="center"><a href="../README.md">English</a> · <strong>Deutsch</strong></p>
+<p align="center"><a href="../README.md">English</a> &nbsp;·&nbsp; <strong>Deutsch</strong></p>
 
-<p align="center"><img src="assets/aurum-logo.svg" width="44" height="44" alt="AURUM-Logo"></p>
-<h1 align="center">AURUM</h1>
-<p align="center"><strong>Deine Wettbilanz. Ohne Tabellenpflege.</strong></p>
+<p align="center"><img src="assets/aurum-readme-hero-de.svg" width="100%" alt="AURUM — Deine Wettbilanz. Ohne Tabellenpflege."></p>
 
-Erfasse Einzelwetten und Kombis. AURUM berechnet deinen Gewinn oder Verlust, erstellt deinen Ergebniskalender und macht aus deinen Einträgen Grafiken zum Teilen.
+<p align="center"><strong>AURUM ist ein kostenloser Bet Tracker für Windows.</strong><br>Erfasse Einzelwetten und Kombis. Sieh deinen Nettoprofit, deine Tagesbilanzen<br>und erstelle fertige Tippbilder für Telegram, X oder Instagram.</p>
 
-**Kostenlos für Windows · Kein AURUM-Konto · Kein Abo · Lokal gespeichert**
+<p align="center"><strong>Kein AURUM-Konto &nbsp;·&nbsp; Kein Abo &nbsp;·&nbsp; Lokal gespeichert</strong></p>
 
-<p><a href="https://github.com/RhypeDE/AURUM-Bet-Tracker/releases"><strong>Zu den Versionen</strong></a> &nbsp;·&nbsp; <a href="GUIDE.de.md">Erste Schritte</a> &nbsp;·&nbsp; <a href="../RELEASE_NOTES.md">Änderungen</a> &nbsp;·&nbsp; <a href="https://github.com/RhypeDE/AURUM-Bet-Tracker/issues">Fehler melden</a></p>
+<p align="center"><a href="https://github.com/RhypeDE/AURUM-Bet-Tracker/releases/download/v0.1.0-beta.5/AURUM.exe"><img src="assets/download-windows-de.svg" width="342" height="57" alt="AURUM.exe für Windows herunterladen"></a></p>
+<p align="center"><sub>v0.1.0-beta.5 &nbsp;·&nbsp; Windows 10/11 &nbsp;·&nbsp; 64 Bit &nbsp;·&nbsp; Ohne Setup</sub></p>
+<p align="center"><a href="https://github.com/RhypeDE/AURUM-Bet-Tracker/releases">Alle Versionen</a> &nbsp;·&nbsp; <a href="GUIDE.de.md">Erste Schritte</a> &nbsp;·&nbsp; <a href="https://github.com/RhypeDE/AURUM-Bet-Tracker/issues">Feedback &amp; Fehler</a></p>
 
-![AURUM mit einzelnen Tipps, Verlusttagen und einer moderat positiven Beispielbilanz](assets/aurum-overview.png)
+[![AURUM Bet Tracker: einzelne Wetten, Tagesbilanzen und gefilterte Kennzahlen](assets/aurum-overview.png)](assets/aurum-overview.png)
 
-<sub>Oberfläche der Beta 5 · Historische Spiele und archivierte Quoten aus Dezember 2024 · Tipps und Einsätze sind Beispiele, kein Nachweis persönlicher Wettergebnisse. <a href="EXAMPLE_DATA.md">Zu den Beispieldaten</a></sub>
+<sub>Beispieltipps und -einsätze zu historischen Spielen aus Dezember 2024, einschließlich Verlusttagen. Produktbeispiel, kein Nachweis persönlicher Wettergebnisse. <a href="EXAMPLE_DATA.md">Zu den Beispielen</a> · Screenshot zum Vergrößern anklicken.</sub>
 
-## Vom Eintrag zur Grafik
+## Dein Tipp. Bereit zum Posten.
 
-| 1. Wette erfassen | 2. Ergebnis eintragen | 3. Auswertung nutzen |
+**Ein Klick auf das Teilen-Symbol macht aus deinem Eintrag ein fertiges Tippbild.** Ohne Screenshots zuzuschneiden oder ein zusätzliches Grafikprogramm zu nutzen. PNG speichern und anschließend im Kanal, in der Gruppe oder im Feed posten.
+
+- **Vor dem Ergebnis:** ein klarer Tippschein mit Begegnung oder Spieler, Datum, Auswahl, Quote und Einsatz.
+- **Nach der Abrechnung:** ein eigenes Ergebnisdesign mit Ausgang und Nettogewinn oder -verlust.
+- **Einzelwetten und Kombis:** alle Tipps, Einzelquoten, Gesamtquote und der gemeinsame Einsatz bleiben zusammen.
+
+<p align="center"><a href="assets/share-pick-de.png"><img align="top" src="assets/share-pick-de.png" width="48%" alt="Beispiel-Tippbild vor dem Ergebnis: Chelsea gegen Aston Villa, Tipp Chelsea, Quote 1,70 und 40 € Einsatz"></a> <a href="assets/share-result-de.png"><img align="top" src="assets/share-result-de.png" width="48%" alt="Beispiel-Ergebnisbild desselben Tipps: gewonnen, mit 28 € Nettoprofit"></a></p>
+
+<sub>Links: Tippschein · Rechts: Ergebnisbild. Dasselbe historische Beispiel mit beispielhaftem Einsatz. Beide PNGs stammen aus dem tatsächlichen AURUM-Export. Zum Vergrößern anklicken.</sub>
+
+**Akzentfarbe, Währung und Sprache deines Journals werden übernommen.** Das AURUM-Branding bleibt enthalten. Für Tages-, Wochen- oder Monatsrückblicke gestaltet Studio zusätzlich quadratische Beiträge und 9:16-Storys.
+
+## Erfassen. Auswerten. Teilen.
+
+| Deine Wetten eintragen | Deine Ergebnisse verstehen | Deine Grafiken erstellen |
 | :--- | :--- | :--- |
-| Spiel oder Spieler wählen, Tipp, Quote und Einsatz eintragen. Bei Bedarf 2–20 Tipps kombinieren. | Gewinn, Verlust oder Storno markieren. AURUM berechnet den Nettoprofit und aktualisiert die zugehörigen Kennzahlen. | Kalender oder interaktiven Profitverlauf ansehen. Einen Wettschein oder eine Studio-Grafik als PNG exportieren. |
+| Spiel- oder Spielerwette, Tipp, Quote und Einsatz. Bei Bedarf 2–20 Tipps mit automatisch berechneter Gesamtquote kombinieren. | Gewinn, Verlust oder Storno setzen. W–L-Bilanz, Nettoprofit, Kalender und interaktiver Profitverlauf aktualisieren sich automatisch. | Einen Tippschein vor dem Ergebnis oder ein Ergebnisbild mit Nettoprofit/-verlust exportieren. Studio gestaltet Beiträge und 9:16-Storys. |
 
-Du trägst die Wetten und Ergebnisse ein. AURUM übernimmt Berechnungen, Tagesbilanzen und die Gestaltung der Grafiken. Eigene Tabellenformeln brauchst du dafür nicht.
+**Außerdem dabei:** Filter, Analyse-Tabs mit eigenen Links, Einsatzfavoriten, Akzentfarben, Deutsch/Englisch, Währungsauswahl, Kalender-PNG/PDF, Wett-CSV und JSON-Sicherungen.
 
-## In drei Schritten starten
+## Öffnen. Einrichten. Erste Wette erfassen.
 
-1. **[Versionen](https://github.com/RhypeDE/AURUM-Bet-Tracker/releases)** öffnen und **AURUM.exe** bei der gewünschten Version herunterladen.
-2. Die Datei starten; ein AURUM-Setup ist nicht erforderlich. Ein heruntergeladenes ZIP zuerst entpacken.
-3. Sprache, Währung und Akzent wählen und die erste Wette erfassen. Ein getrennter Modus mit Beispieldaten ist in den Einstellungen verfügbar.
+1. **[AURUM.exe herunterladen](https://github.com/RhypeDE/AURUM-Bet-Tracker/releases/download/v0.1.0-beta.5/AURUM.exe)** und auf deinem PC speichern.
+2. Öffnen und Sprache, Währung sowie Akzent wählen. Ein AURUM-Setup oder Konto brauchst du nicht.
+3. Eine Wette erfassen und später das Ergebnis eintragen. Zum Ausprobieren gibt es in den Einstellungen eine getrennte Demo mit Beispieldaten.
 
-**Voraussetzungen:** Windows 10/11 mit 64 Bit und Microsoft Edge WebView2 Runtime – die Microsoft-Komponente zur Darstellung der Programmoberfläche. AURUM ist eine öffentliche Beta und derzeit nicht digital signiert. [Starthilfe und Windows-Meldungen](GUIDE.de.md#starten).
+**Voraussetzungen:** Windows 10/11 mit 64 Bit und Microsoft Edge WebView2 Runtime, die Microsoft-Komponente zur Darstellung der Oberfläche. **Öffentliche Beta · Derzeit unsigniert.** [Starthilfe und Windows-Meldungen](GUIDE.de.md#starten).
 
 <details>
-<summary><strong>Die Funktionen ansehen</strong></summary>
+<summary><strong>Kalender und AURUM Studio ansehen</strong></summary>
 
-- **Einzelwetten und Kombis:** getrennte Spiel-/Spielereingabe, passende Spielermärkte und automatische Kombiquote.
-- **Gefilterte Kennzahlen:** Wetten, W–L-Bilanz, bisherige Trefferquote, Nettoprofit und offene Wetten folgen deinen Filtern in der Übersicht.
-- **Kalender und Kurve:** Tages-, Monats- und Jahresergebnisse einschließlich Verlusttagen; ein interaktiver Profitverlauf mit eigenem Zeitraum.
-- **Wettscheine teilen:** einzelne Tipps vor der Abrechnung oder ein eigenes Ergebnisdesign nach der Abrechnung exportieren.
-- **AURUM Studio:** Kalender, Profitkurve oder Bilanz als quadratischen Beitrag oder 9:16-Story gestalten.
-- **Analyse-Tabs:** Analyseseiten öffnen, Tabs sortieren und eigene Links mit Beschreibung ergänzen.
-- **Deine Einstellungen:** Deutsch/Englisch, Akzentfarben, Währungsanzeige und eigene Einsatzfavoriten.
-- **Exporte:** Kalender als PNG/PDF, Wettdaten als CSV sowie JSON-Sicherungen und Wiederherstellung.
+**Dein Monat, Tag für Tag.** Tagesgewinn/-verlust, Gewinntage und Monatsbilanz ansehen. Ein Klick auf einen Tag zeigt die zugehörigen Wetten.
 
-**Kalender – einzelne Tage im Zusammenhang mit dem Monat sehen.**
+![AURUM-Kalender mit Gewinn- und Verlusttagen](assets/aurum-calendar.png)
 
-![AURUM-Kalender mit Gewinn- und Verlusttagen im Dezember 2024](assets/aurum-calendar.png)
+**Eine Grafik aus deinem Journal.** Studio erstellt Kalender-, Profitkurven- oder Bilanzgrafiken für Tag, Woche oder Monat. Wähle einen quadratischen Beitrag oder eine 9:16-Story; Geldbeträge kannst du ausblenden.
 
-**Studio – eine Grafik für deinen gewählten Zeitraum erstellen.**
+![AURUM Studio mit einer Grafik im Story-Format](assets/aurum-studio.png)
 
-![AURUM Studio mit demselben Beispieljournal als Grafik im Story-Format](assets/aurum-studio.png)
-
-Alle Abbildungen verwenden dasselbe Beispieljournal. Sie zeigen die Software, keine Wettempfehlungen und keinen unabhängig geprüften Leistungsnachweis.
+Alle Screenshots verwenden dasselbe Beispieljournal. Sie zeigen die Software und sind keine Wettempfehlungen.
 
 </details>
 
 <details>
-<summary><strong>Deine Daten und künftige Updates</strong></summary>
+<summary><strong>Deine Daten, Backups und Programmupdates</strong></summary>
 
-Dein Journal liegt getrennt von der Programmdatei:
+Dein Journal liegt getrennt von AURUM.exe:
 
 ```text
 %LOCALAPPDATA%\AURUM . Wettjournal\Daten\journal.json
 ```
 
-AURUM benötigt kein Konto und lädt dein Journal nicht in eine AURUM-Cloud hoch. Das Journal funktioniert offline. Externe Analyseseiten benötigen Internet und haben eigene Konten und Datenschutzregeln.
+Das Journal funktioniert offline und wird nicht in eine AURUM-Cloud hochgeladen. Externe Analyseseiten benötigen Internet und haben eigene Konten und Datenschutzregeln. Die lokale Journaldatei ist **nicht verschlüsselt**: Wer auf die Datei zugreifen kann, kann sie lesen.
 
-Die lokale Datei ist **nicht verschlüsselt**. Wer Zugriff auf diese Datei hat, kann sie lesen. Automatische lokale Sicherungen sowie manuelle JSON-Backups und Wiederherstellung sind vorhanden. Eine Sicherung im selben Ordner schützt nicht vor dem Verlust des gesamten Geräts.
+Automatische lokale Sicherungen und manueller JSON-Export/-Import sind vorhanden. Eine zusätzliche Sicherung außerhalb dieses Ordners schützt auch beim Verlust des Geräts.
 
-Vor einem Update ein JSON-Backup exportieren, AURUM schließen und die Programmdatei ersetzen. Dein Journal bleibt im Datenordner. Beachte mögliche versionsbezogene Hinweise in den Patchnotes.
-
-[Zur Anleitung für Daten und Updates](GUIDE.de.md#daten-und-updates).
+Für ein Update ein JSON-Backup exportieren, AURUM vollständig schließen und die Programmdatei ersetzen. Dein Journal bleibt im Datenordner. [Daten- und Updatehilfe](GUIDE.de.md#daten-und-updates).
 
 </details>
 
-## Offen entwickelt
+---
 
-Entwickelt von [RhypeDE](https://github.com/RhypeDE). AURUM ist eine öffentliche Beta: Verfolge [Versionen und Änderungen](https://github.com/RhypeDE/AURUM-Bet-Tracker/releases), sieh dir den [Quellcode unter app/](../app) an oder [melde ein Problem](https://github.com/RhypeDE/AURUM-Bet-Tracker/issues) mit Versionsnummer und Schritten zum Nachstellen. Persönliche Journaldaten gehören nicht in öffentliche Fehlermeldungen.
+Entwickelt von [RhypeDE](https://github.com/RhypeDE) · [Änderungen](../RELEASE_NOTES.md) · [Quellcode](../app) · [MIT-Lizenz](../LICENSE) · [Drittanbieter-Lizenzen](../Lizenzen)
 
-[MIT-Lizenz](../LICENSE) · [Fremdkomponenten](../Lizenzen) · [Build- und Prüfhinweise](../app/DEVELOPMENT.md)
+AURUM dokumentiert deine Wetten; es platziert sie nicht und sagt keine Gewinne voraus. Die bisherige Trefferquote beschreibt vergangene Ergebnisse.

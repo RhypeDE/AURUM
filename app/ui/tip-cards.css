@@ -18,3 +18,19 @@
 .leg-editor.is-straight .leg-grid>.leg-market,.leg-editor.is-straight .leg-grid>.leg-choice,.leg-editor.is-straight .leg-grid>.leg-odds,.leg-editor.is-straight .leg-grid>.leg-status{grid-column:span 3}
 .leg-editor.is-player .leg-grid>.leg-line,.leg-editor.is-player .leg-grid>.leg-odds,.leg-editor.is-player .leg-grid>.leg-status{grid-column:span 4}
 @media(max-width:570px){.leg-grid>.leg-kind{grid-column:1/-1}.leg-grid>.leg-sport{grid-column:1/-1}.leg-editor.is-straight .leg-grid>.leg-market,.leg-editor.is-straight .leg-grid>.leg-choice,.leg-editor.is-straight .leg-grid>.leg-odds,.leg-editor.is-straight .leg-grid>.leg-status{grid-column:span 6}.leg-editor.is-player .leg-grid>.leg-line,.leg-editor.is-player .leg-grid>.leg-odds,.leg-editor.is-player .leg-grid>.leg-status{grid-column:span 6}}
+
+/* The preview and PNG use the very same canvas and embedded export font. */
+body:has(#tip-preview-dialog[open]){overflow:hidden;overflow-anchor:none}
+.tip-preview-dialog{width:min(664px,calc(100vw - 32px));max-width:664px;max-height:calc(100dvh - 40px);padding:0;overflow:hidden;scrollbar-gutter:auto}
+.tip-preview-dialog[open]{display:flex;flex-direction:column}
+.tip-preview-dialog .modal-head,.tip-preview-dialog .modal-foot{flex-shrink:0}
+.tip-preview-heading{min-width:0}
+.tip-preview-heading p{margin:5px 0 0;color:var(--muted);font-size:12px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.tip-preview-body{min-height:120px;min-width:0;overflow:auto;overscroll-behavior:contain;background:var(--bg);text-align:center;padding:20px}
+#tip-preview-stage{width:100%;display:grid;place-items:center}
+#tip-preview-stage canvas{display:block;width:100%;max-width:520px;height:auto;border-radius:16px;box-shadow:0 12px 40px #00000035}
+#tip-preview-status{margin:25px 0;color:var(--muted);font-size:13px;overflow-wrap:anywhere}
+#tip-preview-retry{margin:0 auto 20px}
+.tip-preview-dialog .modal-foot{align-items:center;justify-content:space-between;gap:12px}
+#tip-preview-size{color:var(--muted);font-size:11px;font-variant-numeric:tabular-nums}
+@media(max-width:570px){.tip-preview-dialog{width:calc(100vw - 20px);max-height:calc(100dvh - 20px)}.tip-preview-body{padding:12px}.tip-preview-dialog .modal-head h2{font-size:17px}.tip-preview-dialog .modal-foot{padding:14px}.tip-preview-dialog .modal-foot .btn{padding:10px 12px}}

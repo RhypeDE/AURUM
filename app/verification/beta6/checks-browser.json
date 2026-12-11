@@ -1,0 +1,26 @@
+{
+  "exactPngParity": true,
+  "outcomes": [
+    "pending",
+    "won",
+    "lost",
+    "void"
+  ],
+  "player": true,
+  "twentyLegCombo": true,
+  "edit": true,
+  "expand": true,
+  "scrollAndFocus": true,
+  "escape": true,
+  "backdrop": true,
+  "keyboardTrap": true,
+  "widths": [
+    1440,
+    1024,
+    760,
+    390
+  ],
+  "english": true,
+  "noPreviewWrites": true,
+  "errors": []
+}

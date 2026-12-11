@@ -498,7 +498,7 @@
       const resultControl = b.status === 'pending' && !combo
         ? `<div class="quick-results" role="group" aria-label="Ergebnis für ${esc(b.event)}"><button class="quick-result win" data-action="settle-won" data-id="${esc(b.id)}" title="Als gewonnen markieren" aria-label="${esc(b.event)} als gewonnen markieren">W</button><button class="quick-result loss" data-action="settle-lost" data-id="${esc(b.id)}" title="Als verloren markieren" aria-label="${esc(b.event)} als verloren markieren">L</button><button class="quick-result push" data-action="settle-void" data-id="${esc(b.id)}" title="Push / Einsatz zurück" aria-label="${esc(b.event)} als Push markieren">S</button></div>`
         : `<span class="result-badge ${b.status}" title="Ergebnis über Bearbeiten ändern">${labels[b.status]}</span>`;
-      html += `<article class="bet-row" data-id="${esc(b.id)}" aria-label="${esc(b.event)}"><div class="sport-icon" title="${esc(Core.sportLabel(b.sport))}" role="img" aria-label="${esc(Core.sportLabel(b.sport))}">${icon(symbol)}</div><div class="bet-main"><button class="bet-title" data-action="${combo?'combo-toggle':'edit'}" data-id="${esc(b.id)}" ${combo?`aria-expanded="${expandedCombos.has(b.id)}" aria-controls="combo-details-${esc(b.id)}"`: ''} title="${combo?'Tipps anzeigen / ausblenden':'Wette bearbeiten'}">${esc(b.event)}</button><div class="bet-desc" title="${esc(Core.selectionLabel(b) + (b.notes?' · '+b.notes:''))}">${esc(combo?I18n.t(presentation.subtitle):presentation.subtitle)}</div></div><div class="bet-pick${presentation.straight?' chosen-pick':''}${presentation.missing?' pick-missing':''}" title="${esc(presentation.pick)}" aria-label="Wettauswahl: ${esc(presentation.pick)}">${selectionMarkup||marker+'<span>'+esc(presentation.pick)+'</span>'}</div><div class="bet-odds bet-number num" title="Quote" aria-label="Quote ${esc(odds)}">${odds}</div><div class="bet-stake bet-number num" title="Einsatz" aria-label="Einsatz ${esc(money(b.stakeCents))}">${money(b.stakeCents)}</div><div class="bet-status" aria-label="Ergebnis: ${labels[b.status]}">${resultControl}</div><div class="bet-profit bet-number num ${profitClass(profit)}" title="Profit / Verlust" aria-label="Profit / Verlust ${b.status==='pending'?'ausstehend':esc(money(profit,true))}">${b.status==='pending'?'—':money(profit,true)}${Number.isSafeInteger(b.profitOverrideCents)?'<span class="manual-marker" title="Manuell eingetragener Nettoprofit">*</span>':''}</div><div class="bet-actions"><button class="icon-btn" data-action="edit" data-id="${esc(b.id)}" title="Bearbeiten" aria-label="${esc(b.event)} bearbeiten">${icon('edit')}</button><button class="icon-btn delete" data-action="delete" data-id="${esc(b.id)}" title="Löschen" aria-label="${esc(b.event)} löschen">${icon('trash')}</button><button class="icon-btn tip-export" data-action="tip-image" data-id="${esc(b.id)}" title="${b.status==='pending'?'Tippbild speichern':'Ergebnisbild speichern'}" aria-label="${esc(b.event)}: ${I18n.t(b.status==='pending'?'Tippbild speichern':'Ergebnisbild speichern')}" aria-busy="${tipExportBusy}" ${tipExportBusy?'disabled':''}>${icon('share')}</button></div></article>`;
+      html += `<article class="bet-row" data-id="${esc(b.id)}" aria-label="${esc(b.event)}"><div class="sport-icon" title="${esc(Core.sportLabel(b.sport))}" role="img" aria-label="${esc(Core.sportLabel(b.sport))}">${icon(symbol)}</div><div class="bet-main"><button class="bet-title" data-action="tip-preview" data-id="${esc(b.id)}" title="Wettschein-Vorschau öffnen" aria-haspopup="dialog">${esc(b.event)}</button><div class="bet-desc" title="${esc(Core.selectionLabel(b) + (b.notes?' · '+b.notes:''))}">${esc(combo?I18n.t(presentation.subtitle):presentation.subtitle)}</div></div><div class="bet-pick${presentation.straight?' chosen-pick':''}${presentation.missing?' pick-missing':''}" title="${esc(presentation.pick)}" aria-label="Wettauswahl: ${esc(presentation.pick)}">${selectionMarkup||marker+'<span>'+esc(presentation.pick)+'</span>'}</div><div class="bet-odds bet-number num" title="Quote" aria-label="Quote ${esc(odds)}">${odds}</div><div class="bet-stake bet-number num" title="Einsatz" aria-label="Einsatz ${esc(money(b.stakeCents))}">${money(b.stakeCents)}</div><div class="bet-status" aria-label="Ergebnis: ${labels[b.status]}">${resultControl}</div><div class="bet-profit bet-number num ${profitClass(profit)}" title="Profit / Verlust" aria-label="Profit / Verlust ${b.status==='pending'?'ausstehend':esc(money(profit,true))}">${b.status==='pending'?'—':money(profit,true)}${Number.isSafeInteger(b.profitOverrideCents)?'<span class="manual-marker" title="Manuell eingetragener Nettoprofit">*</span>':''}</div><div class="bet-actions"><button class="icon-btn" data-action="edit" data-id="${esc(b.id)}" title="Bearbeiten" aria-label="${esc(b.event)} bearbeiten">${icon('edit')}</button><button class="icon-btn delete" data-action="delete" data-id="${esc(b.id)}" title="Löschen" aria-label="${esc(b.event)} löschen">${icon('trash')}</button><button class="icon-btn tip-export" data-action="tip-image" data-id="${esc(b.id)}" title="${b.status==='pending'?'Tippbild speichern':'Ergebnisbild speichern'}" aria-label="${esc(b.event)}: ${I18n.t(b.status==='pending'?'Tippbild speichern':'Ergebnisbild speichern')}" aria-busy="${tipExportBusy}" ${tipExportBusy?'disabled':''}>${icon('share')}</button></div></article>`;
     if(combo) html += comboDetails(b)+'</div>';
     }
     if(last) html += '</section>';
@@ -922,19 +922,94 @@
   async function exportTipImage(betId) {
     if(tipExportBusy||saving)return;
     const source=bets().find(b=>b.id===betId);if(!source)return;
-    tipExportBusy=true;
-    const setBusy=busy=>document.querySelectorAll('[data-action="tip-image"]').forEach(button=>{button.disabled=busy||saving;button.setAttribute('aria-busy',String(busy));});
-    setBusy(true);
+    setTipImageBusy(true);
     try {
-      const current=active(),model=AurumTipCards.snapshot(source,{describe:betPresentation,translate:I18n.t,language:current.language,currency:current.currency,accent:Core.themes.find(theme=>theme.id===current.accent)?.color,demo:isDemo});
-      if(document.fonts?.ready)await document.fonts.ready;
-      const canvas=document.createElement('canvas');await AurumTipCards.ready();AurumTipCards.paint(canvas,model);
-      const blob=await new Promise((resolve,reject)=>canvas.toBlob(blob=>blob?resolve(blob):reject(Error('Bild konnte nicht erstellt werden.')),'image/png'));
-      const name=`AURUM_${model.status==='pending'?'Tipp':'Ergebnis'}${model.demo?'_DEMO':''}_${model.date}_${source.id}.png`;
-      const saved=await download(blob,name);toast(saved?'PNG gespeichert.':'Export abgebrochen.');
+      const model=tipImageSnapshot(source),canvas=await renderTipImage(model);
+      await saveTipImage(canvas,model,source.id);
     } catch(error) {toast(I18n.t('Bildexport fehlgeschlagen:')+' '+I18n.t(String(error?.message||error)));}
-    finally {tipExportBusy=false;setBusy(false);}
+    finally {setTipImageBusy(false);}
   }
+  function tipImageSnapshot(source) {
+    const current=active();
+    return AurumTipCards.snapshot(source,{describe:betPresentation,translate:I18n.t,language:current.language,currency:current.currency,accent:Core.themes.find(theme=>theme.id===current.accent)?.color,demo:isDemo});
+  }
+  async function renderTipImage(model) {
+    if(document.fonts?.ready)await document.fonts.ready;
+    await AurumTipCards.ready();
+    return AurumTipCards.paint(document.createElement('canvas'),model);
+  }
+  async function saveTipImage(canvas,model,betId) {
+    const blob=await new Promise((resolve,reject)=>canvas.toBlob(blob=>blob?resolve(blob):reject(Error('Bild konnte nicht erstellt werden.')),'image/png'));
+    const name=`AURUM_${model.status==='pending'?'Tipp':'Ergebnis'}${model.demo?'_DEMO':''}_${model.date}_${betId}.png`;
+    const saved=await download(blob,name);toast(saved?'PNG gespeichert.':'Export abgebrochen.');
+  }
+  let tipPreview=null;
+  function setTipImageBusy(busy) {
+    tipExportBusy=busy;
+    document.querySelectorAll('[data-action="tip-image"]').forEach(button=>{button.disabled=busy||saving;button.setAttribute('aria-busy',String(busy));});
+    $('tip-preview-download').disabled=busy||saving||!tipPreview?.canvas;
+    $('tip-preview-download').setAttribute('aria-busy',String(busy));
+  }
+  function restoreTipPreview() {
+    if($('tip-preview-dialog').open)return;
+    const previous=tipPreview;tipPreview=null;
+    $('tip-preview-stage').replaceChildren();$('tip-preview-size').textContent='';
+    $('tip-preview-download').disabled=true;
+    if(previous){
+      const focus=previous.focus?.isConnected?previous.focus:Array.from(document.querySelectorAll('.bet-title')).find(button=>button.dataset.id===previous.id);
+      focus?.focus({preventScroll:true});
+      window.scrollTo({left:previous.x,top:previous.y,behavior:'instant'});
+    }
+  }
+  function closeTipPreview() {
+    if($('tip-preview-dialog').open)$('tip-preview-dialog').close();
+    restoreTipPreview();
+  }
+  async function paintTipPreview(state) {
+    const status=$('tip-preview-status'),retry=$('tip-preview-retry');
+    status.textContent=I18n.t('Bild wird vorbereitet …');status.classList.remove('hidden');
+    retry.classList.add('hidden');$('tip-preview-stage').setAttribute('aria-busy','true');
+    try {
+      const canvas=await renderTipImage(state.model);
+      if(tipPreview!==state||!$('tip-preview-dialog').open)return;
+      canvas.setAttribute('role','img');
+      canvas.setAttribute('data-user-text','');
+      canvas.setAttribute('aria-label',[state.model.event,dateLabel(state.model.date),I18n.t(labels[state.model.status]),...state.model.parts.map(part=>[part.event,part.market,part.selection,I18n.t('Quote')+' '+part.odds].join(' · ')),I18n.t('Einsatz')+' '+money(state.model.stakeCents),...(state.model.status==='pending'?[]:[I18n.t('Profit / Verlust')+' '+money(state.model.profitCents,true)])].join(' · '));
+      state.canvas=canvas;$('tip-preview-stage').replaceChildren(canvas);
+      status.classList.add('hidden');$('tip-preview-size').textContent=`PNG · ${canvas.width} × ${canvas.height}`;
+      $('tip-preview-download').disabled=tipExportBusy||saving;
+    } catch(error) {
+      if(tipPreview!==state||!$('tip-preview-dialog').open)return;
+      status.textContent=I18n.t('Bildexport fehlgeschlagen:')+' '+I18n.t(String(error?.message||error));
+      retry.classList.remove('hidden');
+    } finally {if(tipPreview===state)$('tip-preview-stage').setAttribute('aria-busy','false');}
+  }
+  async function openTipPreview(betId,trigger) {
+    if(saving||$('tip-preview-dialog').open)return;
+    const source=bets().find(b=>b.id===betId);if(!source)return;
+    let model;
+    try{model=tipImageSnapshot(source);}catch(error){toast(I18n.t('Bildexport fehlgeschlagen:')+' '+I18n.t(String(error?.message||error)));return;}
+    const state={id:betId,model,canvas:null,x:window.scrollX||0,y:window.scrollY||0,focus:trigger||document.activeElement};
+    tipPreview=state;$('tip-preview-event').textContent=model.event;
+    $('tip-preview-size').textContent='';$('tip-preview-stage').replaceChildren();$('tip-preview-download').disabled=true;
+    $('tip-preview-dialog').showModal();
+    await paintTipPreview(state);
+  }
+  async function downloadTipPreview() {
+    const state=tipPreview;
+    if(!state?.canvas||tipExportBusy||saving)return;
+    setTipImageBusy(true);
+    try{await saveTipImage(state.canvas,state.model,state.id);}
+    catch(error){toast(I18n.t('Bildexport fehlgeschlagen:')+' '+I18n.t(String(error?.message||error)));}
+    finally{setTipImageBusy(false);}
+  }
+  $('tip-preview-dialog').addEventListener('cancel',event=>{event.preventDefault();closeTipPreview();});
+  $('tip-preview-dialog').addEventListener('close',restoreTipPreview);
+  $('tip-preview-dialog').addEventListener('click',event=>{
+    if(event.target!==$('tip-preview-dialog'))return;
+    const rect=event.currentTarget.getBoundingClientRect();
+    if(event.clientX<rect.left||event.clientX>rect.right||event.clientY<rect.top||event.clientY>rect.bottom)closeTipPreview();
+  });
   function filename(extension,all=false) {return `AURUM${isDemo?'_DEMO':''}_${all?'alle_Wetten':prefix()}.${extension}`;}
   async function backup() {
     try{
@@ -1062,6 +1137,10 @@
       case 'add':openBet();break;
       case 'edit':openBet(button.dataset.id);break;
       case 'tip-image':await exportTipImage(button.dataset.id);break;
+      case 'tip-preview':await openTipPreview(button.dataset.id,button);break;
+      case 'tip-preview-close':closeTipPreview();break;
+      case 'tip-preview-download':await downloadTipPreview();break;
+      case 'tip-preview-retry':if(tipPreview)await paintTipPreview(tipPreview);break;
       case 'leg-add':if(editorLegs.length<Core.maxLegs){editorLegs.push(blankLeg());renderLegs();preview();}break;
       case 'leg-remove':if(editorLegs.length>2){editorLegs=editorLegs.filter(leg=>leg.id!==button.dataset.leg);renderLegs();preview();}break;
       case 'combo-toggle':if(expandedCombos.has(button.dataset.id))expandedCombos.delete(button.dataset.id);else expandedCombos.add(button.dataset.id);renderList();break;

@@ -1,29 +1,28 @@
-AURUM v0.1.0-beta.5 — finale Ergänzungen, 10.12.2026
+AURUM v0.1.0-beta.6 — Releasevorbereitung, 11.12.2026
 
 BESTANDEN
-38 JS-Funktionssuites einschließlich neuer Spieler-Marktprüfung für alle Sportarten.
-Einzel-/Kombi-Eingabe, Bearbeiten, kompatible Sportwechsel, getrennte Rollenentwürfe,
-Altbestand, Neustart, Quoten/Abrechnung, JSON-Sicherungen, Sprache und Währungen.
-Echter Chromium: Spiel-/Spielerwetten, gemischte Kombis, sämtliche Marktlisten,
-PNG-Export, Englisch/Deutsch, responsive Formulare 390/760/1024/1440 px.
-Native Go-Tests mit echter Dateispeicherung: sämtliche neuen Marktarten werden
-anhand derselben JS-validierten Testdaten akzeptiert und unverändert geladen.
-Windows-vet, Windows-x64-GUI-Cross-Build und PE-/Ressourcenprüfung bestanden.
-Eingebettete Oberfläche entspricht exakt dem geprüften Quellcode.
-Finanzberechnung, Datenordner, Journalversion 5, native Brücke und Browsercode
-bleiben erhalten. Die Recherche fügt keine neue API oder Netzwerkanbindung hinzu.
+39 JavaScript-Funktionssuiten. Die Prüfung der Versionshinweise wurde für
+Beta 6 aktualisiert und separat erneut bestanden.
+Echter Chromium: Vorschau, Vorschau-Download und direktes Teilen liefern das
+identische PNG. Pending/Won/Lost/Void, Spielerwette und 20-Tipp-Kombi geprüft.
+Schließen/Fokus/Scrollposition, Stift-Bearbeitung, Kombi-Aufklappen, DE/EN sowie
+390/760/1024/1440 px geprüft. Vorschau-/Exportpfade ändern keine Wettdaten.
+Native Go-Tests und Windows-vet, x64-GUI-Build und PE-/Ressourcenprüfung bestanden.
+Eingebettete Oberfläche entspricht exakt ui.html. Manifest 0.1.0.6, Runtime
+0.1.0-beta.6 und transparente Icons in sieben Auflösungen geprüft.
+Post-Release-README auf Deutsch/Englisch, Downloadziele, Bilder, Klappbereiche
+und schmale/weite Darstellung geprüft. Veröffentlichung des neuen Assets steht
+noch aus; Nach-Release/ wird erst danach hochgeladen.
 
-WEBSITE
-Alle Downloadlinks zeigen auf v0.1.0-beta.5/AURUM.exe. Angezeigte Prüfsumme und
-Dateigröße entsprechen exakt der beiliegenden EXE. Screenshots zeigen Beta 5
-mit demselben historischen Beispieljournal (Dezember 2024, +78 €).
-14 responsive Sprach-/Breitenkombinationen, Screenshot-Tabs, Zoom, Fokus, Menüs,
-englische Standardsprache, reduzierte Bewegung und geneigter Rahmen geprüft.
+UNVERÄNDERT
+Journalformat 5, Berechnungen, Speicherort, native Speicherung, Brücke und
+Analysecode. Native Codeänderung gegenüber Beta 5: Versionskonstante.
+Öffentliche Beta-5-EXE unverändert. Kein privates Journal gelesen oder verändert.
 
-GRENZEN
-Oberflächentests nutzen eine kontrollierte native Schnittstelle; Go-Speichertests
-echte temporäre Testdateien. Kein privates Journal wurde gelesen oder verändert.
-Die tatsächliche EXE und ihre Systemdialoge wurden hier nicht unter Windows/
-WebView2 ausgeführt. Vor Veröffentlichung einmal praktisch unter Windows starten.
-Keine digitale Signatur oder neue unabhängige Sicherheitszertifizierung.
-Es wurde nichts auf GitHub hochgeladen oder live geschaltet.
+PRAKTISCHE GRENZEN
+Die EXE und der native Windows-Speicherdialog konnten hier nicht unter
+Windows/WebView2 gestartet werden. Vor Veröffentlichung einmal unter Windows
+testen. Die allgemeinen alten Layout-Sammelsuiten wurden nicht erneut ausgeführt;
+die neue Vorschau und das README wurden gezielt im verfügbaren Chromium geprüft.
+Keine digitale Signatur oder neue Sicherheitszertifizierung hinzugefügt.
+Keine Website und kein Setup gebaut; nichts auf GitHub veröffentlicht.

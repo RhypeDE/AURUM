@@ -10,7 +10,7 @@
     "guideEnglish": "docs/GUIDE.en.md",
     "guideGerman": "docs/GUIDE.de.md",
     "releaseNotes": "RELEASE_NOTES.md",
-    "websiteEntry": "index.html",
+    "websiteEntry": null,
     "licenses": [
       "LICENSE",
       "Lizenzen"
@@ -19,7 +19,8 @@
   "deliveryFolders": {
     "repositoryUpdate": "Repository",
     "releaseAssets": "Release",
-    "instructions": "GITHUB-ANLEITUNG.txt"
+    "instructions": "GITHUB-ANLEITUNG.txt",
+    "afterPublication": "Nach-Release"
   },
   "releaseAssets": {
     "exe": "AURUM.exe",
@@ -34,15 +35,24 @@
   "extraReadmeEnglishAlias": false,
   "uploadInstructionsAlsoInChat": true,
   "automaticPublishing": false,
-  "publishWebsiteAfterReleaseAsset": true,
+  "publishWebsiteAfterReleaseAsset": false,
   "documentationOnlyUpdateNeedsAppRelease": false,
   "preserveJournalDataAndFolder": true,
   "website": {
-    "currentEntry": "index.html",
+    "currentEntry": null,
     "pagesFolderSettingNotRead": true,
     "doNotMoveWithoutCoordinatingPagesSetting": true,
     "selfContainedBuiltHtml": true,
-    "noVideoDemo": true
+    "noVideoDemo": true,
+    "googleSiteVerification": {
+      "metaName": "google-site-verification",
+      "content": "yZgQfOm5jO4ZYuJ9Ro0FM-AKBmCt2PpL2_QqNV_PsUg",
+      "preserveAcrossRebuilds": true,
+      "additionalToDescription": true
+    },
+    "status": "discontinued-by-owner",
+    "doNotPublishOrReenable": true,
+    "archivedEntry": "index.html"
   },
   "screenshots": {
     "sameJournalAcrossImages": true,
@@ -55,5 +65,44 @@
       50
     ]
   },
-  "workflowDocument": "docs/RELEASE_WORKFLOW.md"
+  "workflowDocument": "docs/RELEASE_WORKFLOW.md",
+  "publicEntry": "README.md",
+  "websiteEnabled": false,
+  "readme": {
+    "style": "compact-product-page",
+    "accent": "gold-on-dark",
+    "englishDefault": true,
+    "germanFile": "docs/README.de.md",
+    "downloadButton": {
+      "assetEN": "docs/assets/download-windows-en.svg",
+      "assetDE": "docs/assets/download-windows-de.svg",
+      "directExeUrl": "https://github.com/RhypeDE/AURUM-Bet-Tracker/releases/download/v0.1.0-beta.5/AURUM.exe",
+      "release": "v0.1.0-beta.5",
+      "pinPrereleaseAsset": true,
+      "updateBothLanguagesAfterReleaseAssetExists": true
+    },
+    "unreleasedAppFeaturesMustNotBeAdvertised": true,
+    "sharingFeature": {
+      "prominentDedicatedSection": true,
+      "platformExamples": [
+        "Telegram",
+        "X",
+        "Instagram"
+      ],
+      "directPosting": false,
+      "publicSince": "v0.1.0-beta.5",
+      "images": [
+        "docs/assets/share-pick-en.png",
+        "docs/assets/share-result-en.png",
+        "docs/assets/share-pick-de.png",
+        "docs/assets/share-result-de.png"
+      ],
+      "renderWithReleasedExporter": true,
+      "exampleJournalRecord": "archive_01",
+      "unreleasedTitlePreviewExcluded": false,
+      "titlePreviewPreparedIn": "v0.1.0-beta.6"
+    }
+  },
+  "preparedRelease": "v0.1.0-beta.6",
+  "preparedReleasePublished": false
 }

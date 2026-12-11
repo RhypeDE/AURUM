@@ -144,3 +144,5 @@ The installer uses zlib compression. Full component copyright/license notices
 are included as NSIS-NOTICES.txt in the installed application folder and as
 installer/NSIS-NOTICES.txt in the source archive. NSIS source is available at
 https://sourceforge.net/projects/nsis/files/NSIS%203/3.11/
+
+Manrope font: Copyright 2018 The Manrope Project Authors. SIL Open Font License 1.1. See Manrope-OFL.txt. Source: https://github.com/google/fonts/tree/main/ofl/manrope

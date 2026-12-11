@@ -73,7 +73,7 @@ async function main(){
   app.click('[data-action="toast-undo"]');await until(()=>!app.d.body.classList.contains('is-saving'));
   expect(app,['1','0 – 0','—','0,00 €','1']);
   // Editing existing PRA records shows PAR without rewriting the journal's keys.
-  app.click('.bet-title[data-id="NBA-Spieler"]');
+  app.click('.bet-actions [data-action="edit"][data-id="NBA-Spieler"]');
   assert.equal(app.$('#bet-market').selectedOptions[0].textContent,'PAR');
   app.click('#bet-editor [data-action="editor-close"]');
   assert.equal(app.saved().bets.find(b=>b.id==='NBA-Spieler').market,'PRA');

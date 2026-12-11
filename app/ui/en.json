@@ -682,5 +682,15 @@
   "Steals": "Steals",
   "Blocks": "Blocks",
   "Ballverluste": "Turnovers",
-  "Assists + Rebounds": "Assists + rebounds"
+  "Assists + Rebounds": "Assists + rebounds",
+  "Wettschein-Vorschau öffnen": "Open bet slip preview",
+  "Wettschein-Vorschau": "Bet slip preview",
+  "Bild wird vorbereitet …": "Preparing your image …",
+  "PNG herunterladen": "Download PNG",
+  "Ein Klick auf den Spiel- oder Spielernamen öffnet die Wettschein-Vorschau. Dort kannst du genau diese Grafik als PNG herunterladen. Das Teilen-Symbol speichert das Bild direkt; Bearbeiten bleibt über das Stift-Symbol erreichbar.": "Click a match or player name to preview the bet slip. Download that exact image as a PNG from the preview. The share icon saves it directly; use the pencil icon to edit the bet.",
+  "Wettschein-Vorschau per Klick auf Spiel-, Spielername oder Kombititel.": "Preview a slip by clicking a match, player or accumulator title.",
+  "Das angezeigte Tipp- oder Ergebnisbild direkt als PNG herunterladen.": "Download the displayed pick or result card directly as a PNG.",
+  "Beim Schließen bleiben Scrollposition und Tastaturfokus erhalten.": "Closing the preview restores your scroll position and keyboard focus.",
+  "Bearbeiten über den Stift; direktes Speichern über das Teilen-Symbol.": "Use the pencil to edit; use the share icon to save directly.",
+  "Neues README mit Downloadbutton und Tipp-/Ergebnisbeispielen.": "Refreshed README with a download button and pick/result examples."
 }

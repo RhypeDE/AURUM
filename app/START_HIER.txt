@@ -1,12 +1,12 @@
-AURUM v0.1.0-beta.5 — Heim/Auswärts und Spielerwetten
+AURUM v0.1.0-beta.6 · Windows x64 · Ohne Setup
 
-Alte App schließen, die neue AURUM.exe verwenden. Vorher JSON-Backup exportieren.
-Der vorhandene Datenordner wird weiterverwendet.
+Vor dem Update ein JSON-Backup exportieren und AURUM vollständig schließen.
+Neue AURUM.exe starten. Der vorhandene Datenordner wird weiterverwendet.
+Spiel-/Spielername oder Kombititel anklicken: Wettschein-Vorschau.
+PNG herunterladen: genau das sichtbare Tipp-/Ergebnisbild speichern.
+Stift: bearbeiten. Teilen-Symbol: direkt speichern. Tipps-Button: Kombi aufklappen.
+Schließen/Escape: zurück zur bisherigen Scrollposition.
 
-Spielwette: Heim- und Auswärtsmannschaft getrennt eintragen.
-Spielerwette: einzelnes Namensfeld. Bei Kombis wählst du dies je Tipp.
-Auf Tippbildern bleibt der Bindestrich genau in der Mitte.
-README.de.md erklärt die Eingabe, bestehende Daten und Backups.
-RELEASE_NOTES.md enthält die Änderungen auf Englisch und Deutsch.
-
-Nichts wurde auf GitHub hochgeladen. Die echte Windows-Abnahme steht noch aus.
+Die Bilder können anschließend manuell auf Telegram, X, Instagram usw. gepostet
+werden. Ein automatisches Posten oder ein Social-Media-Konto in AURUM ist nicht
+enthalten. Vorschau und Bildexport verändern keine Wettdaten.

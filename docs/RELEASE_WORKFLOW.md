@@ -1,118 +1,136 @@
 # AURUM · Repository and release workflow
 
-Maintainer reference · recorded 11 December 2026 · [machine-readable layout](release-layout.json)
+Owner's current preferences · updated 11 December 2026 · [path metadata](release-layout.json)
 
-This records the owner's accepted packaging and documentation preferences for
-future work. Read it before preparing another AURUM release. If a newer user
-instruction changes the layout, update this document and the JSON together.
+## Public entry: the repository README
+
+The owner has discontinued the public website. README.md is now the product
+introduction, with docs/README.de.md as its German translation. Keep the compact
+black/gold design, a clear benefit statement, a real screenshot and a prominent
+working AURUM.exe download button. GitHub controls document styling: branded
+headers/buttons are local SVG images linked from ordinary HTML/Markdown.
+No custom scripts, CSS, external image generators or badge services are required.
+
+Do not build, upload or re-enable GitHub Pages as part of an app or documentation
+update. The repository may still contain an older index.html; its presence does
+not authorize deployment. Deleting that file or changing Pages settings is a
+separate task. Do not promise that using GitHub alone resolves legal duties.
 
 ## Repository structure
 
 | Path | Purpose |
 | --- | --- |
-| `README.md` | Compact English project introduction; default language |
-| `docs/README.de.md` | German public translation; links resolved from docs/ |
-| `app/` | Unpacked application source, build inputs, tests and vendored dependencies |
-| `docs/` | User guides, screenshots, example-data explanation and this workflow |
-| `index.html` | Current self-contained GitHub Pages landing page at repository root |
-| `RELEASE_NOTES.md` | Current English-first release notes with German in a details block |
-| `LICENSE` and `Lizenzen/` | Project license and third-party notices |
+| README.md | Compact English introduction and direct public EXE download |
+| docs/README.de.md | German translation, with paths resolved from docs/ |
+| app/ | Unpacked source, build inputs, tests and vendored dependencies |
+| docs/ | Guides, screenshots, example evidence and workflow |
+| RELEASE_NOTES.md | English-first patchnotes, German in an expandable section |
+| LICENSE and Lizenzen/ | Project and dependency licensing |
 
-Do not put the executable or a source ZIP back into the repository root.
-The public language variants are README.md and docs/README.de.md; no extra
-README.en.md redirect is needed. Upstream dependency READMEs/licenses in vendor
-remain intact. App-internal documentation can serve development purposes, but
-must not be treated as additional public landing pages or copied over the root
-README. Remove obsolete duplicate app-language landing pages only deliberately,
-with their remaining links checked first.
+Keep EXEs and source ZIPs out of the repository root. No third public README or
+README.en.md redirect is needed. Retain dependency licences and vendor READMEs.
+Keep developer documentation distinct from the two public introductions.
 
-The observed repository still has index.html at the root and no docs/index.html.
-Its Pages settings were not read. Keep this entry location until an explicit
-coordinated migration changes both the file and the publishing configuration.
-Do not move it to docs/ just because the user documentation is stored there.
+## Download button and version updates
 
-## Future delivery package
+Verified public baseline: **v0.1.0-beta.5**. The download asset is:
 
-Deliver a ZIP with clearly separated folders:
+https://github.com/RhypeDE/AURUM-Bet-Tracker/releases/download/v0.1.0-beta.5/AURUM.exe
 
-| Package path | What the user does with it |
-| --- | --- |
-| `Repository/` | Copy its contents into the cloned repository, preserving app/ and docs/ |
-| `Release/AURUM.exe` | Attach this exact filename to the new GitHub release |
-| `Release/AURUM-v{version}-Windows-x64.zip` | Optional portable bundle containing the EXE, LICENSE and third-party notices |
-| `Release/SHA256SUMS.txt` | Checksums of the actual release artifacts |
-| `Release/RELEASE_NOTES.md` | Copy into the GitHub release description |
-| `GITHUB-ANLEITUNG.txt` | Manual upload instructions; do not upload this helper to the root |
+The root README and German README have both a linked button image and a normal
+text download link. Both link to the same public asset. Keep the separate release
+list link for older versions and patchnotes. The SVG button labels are version
+independent; the version appears as ordinary text beneath the button.
 
-The overall delivery ZIP is a handover package, not the default end-user download.
-Keep AURUM.exe as the stable release asset name. The source must be readable under
-app/ at the commit tagged for that release. A separate source ZIP may be offered
-as an optional release asset; it is not the sole source publication and does not
-return to the main file list. GitHub's generated tag archive must contain the
-matching unpacked sources.
+All observed releases are prereleases. Do not assume a latest/download shortcut
+resolves to the newest beta. Check the actual release and AURUM.exe asset first.
+For the next app release, update both language files' download URLs, both visible
+version labels and release-layout.json only after the new public asset exists.
 
-For README-only work, ship only the changed repository files and instructions.
-Do not rebuild the EXE, alter an existing release or invent a new app version.
+The owner has requested the Beta 6 release package, including the bet-slip
+preview. It is prepared locally, not published by the agent. Repository/ keeps
+verified Beta 5 README links working during source upload. After publishing the
+Beta 6 EXE asset, upload the contents of Nach-Release/ to switch the two README
+files and download metadata. Follow GITHUB-ANLEITUNG.txt in the delivery.
+
+## Sharing as a visible product benefit
+
+Keep the dedicated post-ready bet-card section prominent in both README
+languages. Show the difference between a pending pick and a settled result with
+net profit/loss. Name Telegram, X and Instagram as places users can upload the
+exported PNG; do not imply automatic posting or platform integrations. The share
+icon is already in public Beta 5. The click-on-title preview is prepared for Beta 6.
+Use the actual public exporter for example images and retain example labels.
 
 ## Content standard
 
-- English is the default; German remains one click away. Verify relative paths
-  separately for README.md, docs/README.de.md and the guides.
-- Lead with a concrete task: record bets, calculate net profit/loss and export
-  results without maintaining spreadsheet formulas.
+- English is the default, with German one click away. Verify language, guide and
+  image paths separately from each file's directory.
+- Explain what AURUM does: manual bet entry and settlement, automatic profit/loss
+  and daily records, shareable graphics. Avoid repetitive marketing slogans.
 - State free Windows use, no AURUM account, no subscription and local storage
-  near the beginning. Do not imply external research providers are free or
-  account-free.
-- Give a short entry → result → export workflow and first-use instructions.
-- Put requirements, unsigned-beta status, local storage path, backups and the
-  unencrypted-file status in accessible, understandable places. Do not promise
-  that a checksum, antivirus result or source publication certifies safety.
-- Keep long feature lists, extra screenshots and storage details collapsible.
-  Avoid repetitive marketing headings and guaranteed-profit implications.
-- README links open release pages, not an automatic direct EXE download.
-  The website's download button may use the versioned direct release asset URL.
-- Use readable app screenshots with consistent, labeled example data and losing
-  days. Historical dates, results and archived quotes must be checked when shown.
-  Picks and stakes remain illustrative. Do not reintroduce the rejected video demo.
-- Provide future patchnotes in English first and German in an expandable block.
+  near the beginning. Research websites retain their own accounts and rules.
+- Keep extra screenshots and data details collapsed. Include first-use steps and
+  link to understandable WebView2/Windows startup help.
+- Keep the data path, backup behavior and unencrypted-file status accurate.
+  AURUM's normal journal path remains
+  %LOCALAPPDATA%\AURUM . Wettjournal\Daten\journal.json.
+- Preserve the existing journal, currencies, schema and financial calculations
+  unless the user specifically authorizes a change.
+- Screenshots share one clearly illustrative journal with losing days. The current
+  images use December 2024 historical fixtures/archived odds and illustrative
+  stakes of EUR 25–50. Preserve the evidence note and modest example results.
+- Show only released capabilities in the public README. No rejected video demo,
+  profit guarantees or claims that a checksum/antivirus check certifies safety.
+- Future patchnotes remain English first, with German in a details block.
 
-## Release procedure
+## Packaging and publishing
+
+For app releases deliver:
+
+- Repository/: actual repository paths with unpacked app/ source and docs.
+- Release/: AURUM.exe, optional portable ZIP and SHA256SUMS.txt.
+- GITHUB-ANLEITUNG.txt: numbered manual publishing instructions.
+
+Repeat the instructions in the chat response. The user publishes manually;
+preparing files does not authorize pushing commits, making a release, changing
+Pages or sending third-party messages.
 
 1. Read the latest user request, this file and release-layout.json. Check the live
-   repository layout and latest published tag before choosing the next version.
-   At this checkpoint Beta 5 is public; do not overwrite its tag or release files
-   when shipping future application changes.
-2. Start from the matching current source under app/. Apply the authorized changes
-   and relevant checks. Preserve the journal folder and existing data. The normal
-   data path remains `%LOCALAPPDATA%\AURUM . Wettjournal\Daten\journal.json`.
-3. Build the Windows executable from that source. Record its hash and size. State
-   which checks ran and any practical Windows/WebView2 acceptance still pending.
-4. Prepare Repository/ and Release/ with consistent version labels. No personal
-   journals, login profiles, credentials, local caches or build outputs belong in
-   the published source tree. Keep required vendor code, resources and licenses.
-5. Update the website's version, asset URL, byte size and SHA-256 using the actual
-   new EXE. Its download must target the exact release tag and AURUM.exe filename.
-6. Give the user a complete package and numbered GitHub instructions in the chat
-   response as well as in GITHUB-ANLEITUNG.txt. The user publishes manually; do not
-   push commits, publish a release or change Pages without a new explicit request.
-7. Upload/commit the source and documentation, then create the new version tag at
-   the matching commit. Attach the exact EXE, portable bundle if provided and
-   checksums; paste bilingual patchnotes and mark beta releases as pre-releases.
-8. Confirm the new release download exists before publishing the updated website
-   entry. If its versioned URL is not live yet, keep the old live page until then.
-9. The root and German README, guides, image captions, source links and release
-   notes must be checked with their actual final destinations. Old releases and
-   the user's journal must not be changed as part of packaging.
+   repository and releases before choosing a new version.
+2. Start from the matching current app/ source, retaining authorized unreleased
+   work. Perform relevant checks and build the Windows EXE when an app release is
+   requested. Record its SHA-256, size and any Windows acceptance still pending.
+3. Prepare matching source/version labels and English/German patchnotes. Include
+   required vendor/resource/licence files; exclude private journals, login
+   profiles, credentials, caches and build outputs from source publication.
+4. Commit unpacked source and documentation, create the tag at the corresponding
+   commit, attach the exact executable/checksums and mark betas as prereleases.
+5. After the public asset exists, update both README download links and version
+   labels. Do not enable a website. Check relative paths at their final locations.
+6. Preserve old releases and the user's data. Never overwrite an old tag or EXE
+   to publish a different build under an already used version.
 
-## Remembering this workflow
+For README-only work, ship only the relevant repository files and instructions.
+Do not rebuild the app or invent a new version. Local preview HTML/images belong
+outside Repository/ and must not be uploaded as a replacement website.
 
-This file and release-layout.json are durable project instructions, not a claim
-of permanent chat memory. Keep them in the repository. On a future conversation,
-point to the repository or provide these files so the packaging convention can
-be read again. The app/NEXT_RELEASE.md reminder links back here.
+## Archived website preferences
 
-## Reference documentation
+If the owner explicitly resumes a website later, the prior self-contained entry
+was index.html at the repository root. Coordinate Pages configuration and entry
+location at that time; do not infer them from the docs/ folder name.
 
-- [GitHub release management](https://docs.github.com/en/repositories/releasing-projects-on-github/managing-releases-in-a-repository)
-- [GitHub source archives](https://docs.github.com/en/repositories/working-with-files/using-files/downloading-source-code-archives)
-- [GitHub Pages publishing source](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
+The owner's former Google verification value is retained in release-layout.json
+for that possible future task:
+
+<meta name="google-site-verification" content="yZgQfOm5jO4ZYuJ9Ro0FM-AKBmCt2PpL2_QqNV_PsUg" />
+
+Preserving this record does not require publishing a page and is not evidence
+of Google indexing or verification. The website remains discontinued.
+
+## Carrying these preferences forward
+
+This file and release-layout.json are durable project instructions. Keep them
+with the repository and refer to them during future work; they are not a promise
+of permanent chat memory. app/NEXT_RELEASE.md points future work to this workflow.

@@ -1,4 +1,4 @@
-# AURUM Desktop v0.1.0-beta.5
+# AURUM Desktop v0.1.0-beta.6
 
 Windows x64, pure-Go WebView2 bindings, offline embedded HTML. No server/account.
 The UI uses Segoe/system fonts, 14 accents, German/English and reduced motion.
@@ -1207,3 +1207,29 @@ option retains an old stored market on an otherwise unchanged edit. Source keys
 (`Sieger`, `PRA`) stay compatible; display labels use `1x2` and `PAR`. No journal
 path, schema version, native bridge or financial formula changes in this patch.
 `PLAYER_MARKETS.md` records researched categories, sources and limitations.
+
+## Unreleased · bet slip preview · 11 December 2026
+
+Tracker titles now invoke `tip-preview`; the edit action remains on the pencil.
+`tipImageSnapshot`, `renderTipImage`, and `saveTipImage` share the existing immutable
+card model, embedded font/canvas renderer, native export bridge, filenames and
+save/cancel behavior. Preview downloads serialize the displayed canvas itself.
+The dialog releases its canvas on close, ignores stale font/render completions,
+restores focus/scroll and retries rendering errors. It never saves journal data.
+
+Run `node tip_preview_ui_test.cjs` with jsdom as for the other UI suites.
+See `../docs/UNRELEASED.md` for current validation and Windows acceptance steps.
+
+
+## Release candidate · Beta 6 · 11 December 2026
+
+The owner requested packaging the title-click bet slip preview and current
+README work for v0.1.0-beta.6. Runtime and manifest versions are now 0.1.0-beta.6 /
+0.1.0.6. The existing COFF resource object had its one same-length manifest
+version updated; all icon resources are preserved and checked against AURUM.ico.
+The legacy NSIS sources are not part of this portable release workflow.
+
+The root README replaces the retired website. Post-publication README files in
+Nach-Release/ target the exact Beta 6 asset. Do not enable Pages or deploy an
+index.html. No journal migration, cloud service or automatic social posting has
+been introduced. This is a prepared build, not a claim of publication.

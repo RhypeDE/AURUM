@@ -58,7 +58,7 @@ async function main(){
  app.fail(true);const previous=disk.data;click('[data-action="settle-lost"][data-id="'+rich.id+'"]');await until(()=>!app.d.body.classList.contains('is-saving'));
  assert.equal(disk.data,previous);assert.equal($('#storage-error').classList.contains('hidden'),false);assert.match($('#save-badge').textContent,/Speicherung prüfen/);
  app.fail(false);click('[data-action="settle-lost"][data-id="'+rich.id+'"]');await until(()=>!app.d.body.classList.contains('is-saving'));assert.equal(app.saved().bets.find(b=>b.id===rich.id).status,'lost');
- click('.bet-title[data-id="'+rich.id+'"]');fill('#bet-profit-override','−10,00');click('#bet-form button[type=submit]');await until(()=>!app.d.body.classList.contains('is-saving'));assert.equal(app.saved().bets.find(b=>b.id===rich.id).profitOverrideCents,-1000);
+ click('.bet-actions [data-action="edit"][data-id="'+rich.id+'"]');fill('#bet-profit-override','−10,00');click('#bet-form button[type=submit]');await until(()=>!app.d.body.classList.contains('is-saving'));assert.equal(app.saved().bets.find(b=>b.id===rich.id).profitOverrideCents,-1000);
  click('[data-action="settings"]');click('#settings-dialog [data-action="backup"]');await until(()=>app.exports.length===1);await delay(10);assert.equal(JSON.parse(app.exports[0].data.toString()).bets.length,2);assert.ok(disk.backupAt);
  const count=app.exports.length;app.cancel(true);click('#settings-dialog [data-action="backup"]');await delay(20);assert.equal(app.exports.length,count);app.cancel(false);click('#settings-dialog [data-close="settings-dialog"]');
  click('#calendar-toggle');click('[data-action="export-csv"]');await until(()=>app.exports.length===2);assert.match(app.exports[1].data.toString(),/PAR/);
@@ -104,7 +104,7 @@ async function main(){
  const writesBefore=app.writes();
  const stale=app.d.createElement('button');stale.dataset.action='settle-lost';stale.dataset.id='under';app.d.body.append(stale);stale.click();await delay(40);
  assert.equal(app.writes(),writesBefore);assert.equal(app.saved().bets.find(b=>b.id==='under').status,'won');stale.remove();
- app.click('.bet-title[data-id="under"]');app.click('[data-form-status="lost"]');app.click('#bet-form button[type=submit]');await until(()=>!app.d.body.classList.contains('is-saving'));
+ app.click('.bet-actions [data-action="edit"][data-id="under"]');app.click('[data-form-status="lost"]');app.click('#bet-form button[type=submit]');await until(()=>!app.d.body.classList.contains('is-saving'));
  assert.equal(app.saved().bets.find(b=>b.id==='under').status,'lost');
  assert.equal(row('under').querySelector('.result-badge').textContent,'Verloren');
  assert.equal(app.reads(),0);assert.equal(app.errors.length,0,app.errors.join('\n'));app.dom.window.close();

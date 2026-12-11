@@ -1,0 +1,39 @@
+{
+  "results": [
+    {
+      "language": "en",
+      "width": 1000,
+      "imagesLoaded": 7,
+      "downloadVisible": true,
+      "detailsFunctional": true,
+      "noPageOverflow": true
+    },
+    {
+      "language": "en",
+      "width": 390,
+      "imagesLoaded": 7,
+      "downloadVisible": true,
+      "detailsFunctional": true,
+      "noPageOverflow": true
+    },
+    {
+      "language": "de",
+      "width": 1000,
+      "imagesLoaded": 7,
+      "downloadVisible": true,
+      "detailsFunctional": true,
+      "noPageOverflow": true
+    },
+    {
+      "language": "de",
+      "width": 390,
+      "imagesLoaded": 7,
+      "downloadVisible": true,
+      "detailsFunctional": true,
+      "noPageOverflow": true
+    }
+  ],
+  "errors": [],
+  "downloadTarget": "prepared Beta 6 asset; upload overlay only after owner publishes",
+  "previewOnly": true
+}
