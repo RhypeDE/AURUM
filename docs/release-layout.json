@@ -2,7 +2,7 @@
   "project": "AURUM",
   "repository": "RhypeDE/AURUM-Bet-Tracker",
   "recordedOn": "2026-12-11",
-  "lastVerifiedRelease": "v0.1.0-beta.5",
+  "lastVerifiedRelease": "v0.1.0-beta.6",
   "repositoryPaths": {
     "appSource": "app",
     "readmeEnglish": "README.md",
@@ -76,8 +76,8 @@
     "downloadButton": {
       "assetEN": "docs/assets/download-windows-en.svg",
       "assetDE": "docs/assets/download-windows-de.svg",
-      "directExeUrl": "https://github.com/RhypeDE/AURUM-Bet-Tracker/releases/download/v0.1.0-beta.5/AURUM.exe",
-      "release": "v0.1.0-beta.5",
+      "directExeUrl": "https://github.com/RhypeDE/AURUM-Bet-Tracker/releases/download/v0.1.0-beta.6/AURUM.exe",
+      "release": "v0.1.0-beta.6",
       "pinPrereleaseAsset": true,
       "updateBothLanguagesAfterReleaseAssetExists": true
     },
@@ -104,5 +104,6 @@
     }
   },
   "preparedRelease": "v0.1.0-beta.6",
-  "preparedReleasePublished": false
+  "preparedReleasePublished": true,
+  "publicationStatus": "verified-public-release-with-AURUM.exe"
 }

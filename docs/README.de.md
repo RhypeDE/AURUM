@@ -6,8 +6,8 @@
 
 <p align="center"><strong>Kein AURUM-Konto &nbsp;·&nbsp; Kein Abo &nbsp;·&nbsp; Lokal gespeichert</strong></p>
 
-<p align="center"><a href="https://github.com/RhypeDE/AURUM-Bet-Tracker/releases/download/v0.1.0-beta.5/AURUM.exe"><img src="assets/download-windows-de.svg" width="342" height="57" alt="AURUM.exe für Windows herunterladen"></a></p>
-<p align="center"><sub>v0.1.0-beta.5 &nbsp;·&nbsp; Windows 10/11 &nbsp;·&nbsp; 64 Bit &nbsp;·&nbsp; Ohne Setup</sub></p>
+<p align="center"><a href="https://github.com/RhypeDE/AURUM-Bet-Tracker/releases/download/v0.1.0-beta.6/AURUM.exe"><img src="assets/download-windows-de.svg" width="342" height="57" alt="AURUM.exe für Windows herunterladen"></a></p>
+<p align="center"><sub>v0.1.0-beta.6 &nbsp;·&nbsp; Windows 10/11 &nbsp;·&nbsp; 64 Bit &nbsp;·&nbsp; Ohne Setup</sub></p>
 <p align="center"><a href="https://github.com/RhypeDE/AURUM-Bet-Tracker/releases">Alle Versionen</a> &nbsp;·&nbsp; <a href="GUIDE.de.md">Erste Schritte</a> &nbsp;·&nbsp; <a href="https://github.com/RhypeDE/AURUM-Bet-Tracker/issues">Feedback &amp; Fehler</a></p>
 
 [![AURUM Bet Tracker: einzelne Wetten, Tagesbilanzen und gefilterte Kennzahlen](assets/aurum-overview.png)](assets/aurum-overview.png)
@@ -26,6 +26,8 @@
 
 <sub>Links: Tippschein · Rechts: Ergebnisbild. Dasselbe historische Beispiel mit beispielhaftem Einsatz. Beide PNGs stammen aus dem tatsächlichen AURUM-Export. Zum Vergrößern anklicken.</sub>
 
+**Neu in Beta 6:** Ein Klick auf Spiel-, Spielername oder Kombititel öffnet genau diese Grafik als Vorschau mit Download. Bearbeiten bleibt über den Stift erreichbar; beim Schließen bleibt deine Scrollposition erhalten.
+
 **Akzentfarbe, Währung und Sprache deines Journals werden übernommen.** Das AURUM-Branding bleibt enthalten. Für Tages-, Wochen- oder Monatsrückblicke gestaltet Studio zusätzlich quadratische Beiträge und 9:16-Storys.
 
 ## Erfassen. Auswerten. Teilen.
@@ -38,7 +40,7 @@
 
 ## Öffnen. Einrichten. Erste Wette erfassen.
 
-1. **[AURUM.exe herunterladen](https://github.com/RhypeDE/AURUM-Bet-Tracker/releases/download/v0.1.0-beta.5/AURUM.exe)** und auf deinem PC speichern.
+1. **[AURUM.exe herunterladen](https://github.com/RhypeDE/AURUM-Bet-Tracker/releases/download/v0.1.0-beta.6/AURUM.exe)** und auf deinem PC speichern.
 2. Öffnen und Sprache, Währung sowie Akzent wählen. Ein AURUM-Setup oder Konto brauchst du nicht.
 3. Eine Wette erfassen und später das Ergebnis eintragen. Zum Ausprobieren gibt es in den Einstellungen eine getrennte Demo mit Beispieldaten.
 
