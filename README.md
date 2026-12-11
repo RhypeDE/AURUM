@@ -6,8 +6,8 @@
 
 <p align="center"><strong>No AURUM account &nbsp;·&nbsp; No subscription &nbsp;·&nbsp; Stored locally</strong></p>
 
-<p align="center"><a href="https://github.com/RhypeDE/AURUM-Bet-Tracker/releases/download/v0.1.0-beta.5/AURUM.exe"><img src="docs/assets/download-windows-en.svg" width="300" height="57" alt="Download AURUM.exe for Windows"></a></p>
-<p align="center"><sub>v0.1.0-beta.5 &nbsp;·&nbsp; Windows 10/11 &nbsp;·&nbsp; 64-bit &nbsp;·&nbsp; No installer</sub></p>
+<p align="center"><a href="https://github.com/RhypeDE/AURUM-Bet-Tracker/releases/download/v0.1.0-beta.6/AURUM.exe"><img src="docs/assets/download-windows-en.svg" width="300" height="57" alt="Download AURUM.exe for Windows"></a></p>
+<p align="center"><sub>v0.1.0-beta.6 &nbsp;·&nbsp; Windows 10/11 &nbsp;·&nbsp; 64-bit &nbsp;·&nbsp; No installer</sub></p>
 <p align="center"><a href="https://github.com/RhypeDE/AURUM-Bet-Tracker/releases">All releases</a> &nbsp;·&nbsp; <a href="docs/GUIDE.en.md">Getting started</a> &nbsp;·&nbsp; <a href="https://github.com/RhypeDE/AURUM-Bet-Tracker/issues">Feedback &amp; issues</a></p>
 
 [![AURUM Bet Tracker: individual bets, daily records and filtered totals](docs/assets/aurum-overview.png)](docs/assets/aurum-overview.png)
@@ -26,6 +26,8 @@
 
 <sub>Left: pick card · Right: settled result card. Same historical example, illustrative stake. Both are PNGs from AURUM’s actual exporter. Click either to enlarge.</sub>
 
+**New in Beta 6:** click a match, player or accumulator title to preview the exact card and download it from the preview. Editing stays on the pencil; closing returns you to the same scroll position.
+
 **Your journal’s accent, currency and language carry through.** AURUM branding is included. For daily, weekly or monthly recaps, Studio also creates square posts and 9:16 stories.
 
 ## Record. Review. Share.
@@ -38,7 +40,7 @@
 
 ## Open the app. Make your first entry.
 
-1. **[Download AURUM.exe](https://github.com/RhypeDE/AURUM-Bet-Tracker/releases/download/v0.1.0-beta.5/AURUM.exe)** and save it on your PC.
+1. **[Download AURUM.exe](https://github.com/RhypeDE/AURUM-Bet-Tracker/releases/download/v0.1.0-beta.6/AURUM.exe)** and save it on your PC.
 2. Open it, then choose your language, currency and accent. No AURUM setup or account is required.
 3. Add a bet and enter its result when settled. A separate demo in Settings lets you explore with sample data.
 
